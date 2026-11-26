@@ -124,9 +124,129 @@
       border-color: rgba(0, 180, 216, 0.2);
     }
 
+    :root {
+      --announce-h: 46px;
+    }
+
+    html {
+      scroll-padding-top: calc(var(--announce-h) + 80px);
+    }
+
+    body.seminario-page {
+      padding-top: var(--announce-h);
+    }
+
+    .announce-bar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 110;
+      height: var(--announce-h);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 1rem;
+      padding: 0 1rem;
+      background: linear-gradient(90deg, #F59E0B 0%, #EA580C 100%);
+      color: #0A0F1E;
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700;
+      font-size: 0.92rem;
+      text-decoration: none;
+      white-space: nowrap;
+      overflow: hidden;
+    }
+
+    .announce-bar::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: -40%;
+      width: 30%;
+      background: linear-gradient(90deg, transparent 0%, rgba(255, 255, 255, 0.35) 50%, transparent 100%);
+      transform: skewX(-20deg);
+      pointer-events: none;
+      animation: announce-shimmer 6s ease-in-out infinite;
+    }
+
+    .announce-text {
+      position: relative;
+      z-index: 1;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .announce-short {
+      display: none;
+    }
+
+    .announce-fire {
+      display: inline-block;
+      animation: announce-pulse 2.4s ease-in-out infinite;
+    }
+
+    .announce-btn {
+      position: relative;
+      z-index: 1;
+      flex-shrink: 0;
+      background: #0A0F1E;
+      color: #F8FAFC;
+      font-size: 0.82rem;
+      padding: 0.4rem 1rem;
+      border-radius: 100px;
+      transition: transform 0.2s ease;
+    }
+
+    .announce-bar:hover .announce-btn {
+      transform: translateX(2px);
+    }
+
+    @keyframes announce-shimmer {
+      0% { left: -40%; }
+      30% { left: 120%; }
+      100% { left: 120%; }
+    }
+
+    @keyframes announce-pulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.18); }
+    }
+
+    @media (max-width: 768px) {
+      :root {
+        --announce-h: 36px;
+      }
+
+      .announce-bar {
+        font-size: 0.78rem;
+        padding: 0 0.75rem;
+      }
+
+      .announce-full,
+      .announce-btn {
+        display: none;
+      }
+
+      .announce-short {
+        display: inline;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .announce-fire {
+        animation: none;
+      }
+
+      .announce-bar::after {
+        display: none;
+      }
+    }
+
     .topbar {
       position: fixed;
-      top: 16px;
+      top: calc(var(--announce-h) + 16px);
       left: 50%;
       transform: translateX(-50%);
       z-index: 100;
@@ -1225,6 +1345,12 @@
 </head>
 <body class="seminario-page">
 
+  <a href="#" data-buy class="announce-bar">
+    <span class="announce-text announce-full"><span class="announce-fire" aria-hidden="true">🔥</span> <span data-template="30 μαθητές έκλεισαν ήδη θέση · 15 θέσεις στα {PRICE}, μετά {OLD_PRICE}"></span></span>
+    <span class="announce-text announce-short"><span class="announce-fire" aria-hidden="true">🔥</span> <span data-template="30 ήδη μέσα · 15 θέσεις στα {PRICE}"></span></span>
+    <span class="announce-btn">Κλείσε τη δική σου →</span>
+  </a>
+
   <div class="topbar">
     <a href="/index.html" class="topbar-brand">
       <span class="topbar-dot" aria-hidden="true"></span>
@@ -1594,7 +1720,7 @@
   </footer>
 
   <div class="sticky-buy">
-    <a href="#" data-buy class="btn btn-primary" data-template="30 ήδη μέσα · Κλείδωσε με {PRICE}"></a>
+    <a href="#" data-buy class="btn btn-primary" data-template="Κλείδωσε με {PRICE}"></a>
   </div>
 
   <div class="img-lightbox" id="img-lightbox" aria-hidden="true">
