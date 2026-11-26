@@ -136,6 +136,18 @@
       padding-top: var(--announce-h);
     }
 
+    body.seminario-page::before {
+      content: '';
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: calc(var(--announce-h) + 16px);
+      background: #0A0F1E;
+      z-index: 99;
+      pointer-events: none;
+    }
+
     .announce-bar {
       position: fixed;
       top: 0;
