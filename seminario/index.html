@@ -5,10 +5,10 @@
   <script>
     const SEMINARIO_CONFIG = {
       PRICE: "29€",
-      PRICE_LABEL: "29€ μόνο για 15 θέσεις ή μέχρι 5 Δεκεμβρίου. Μετά 39€.",
-      OLD_PRICE: "39€",
+      PRICE_LABEL: "29€",
+      OLD_PRICE: "29€",
       PAYMENT_LINK: "https://buy.stripe.com/4gMeVfctNdBTbeI1sg7EQ07",
-      EARLY_BIRD: true,
+      EARLY_BIRD: false,
       PREVIEW_VIDEO_URL: "",
       HERO_VIDEO_URL: "",
       TESTIMONIALS: [
@@ -1358,9 +1358,9 @@
 <body class="seminario-page">
 
   <a href="#" data-buy class="announce-bar">
-    <span class="announce-text announce-full"><span class="announce-fire" aria-hidden="true">🔥</span> <span data-template="30 μαθητές έκλεισαν ήδη θέση · 15 θέσεις στα {PRICE}, μετά {OLD_PRICE}"></span></span>
-    <span class="announce-text announce-short"><span class="announce-fire" aria-hidden="true">🔥</span> <span data-template="30 ήδη μέσα · 15 θέσεις στα {PRICE}"></span></span>
-    <span class="announce-btn">Κλείσε τη δική σου →</span>
+    <span class="announce-text announce-full"><span class="announce-fire" aria-hidden="true">🔥</span> <span data-template="35+ μαθητές το έχουν ήδη · Διαθέσιμο τώρα με {PRICE}"></span></span>
+    <span class="announce-text announce-short"><span class="announce-fire" aria-hidden="true">🔥</span> <span data-template="35+ μαθητές · Διαθέσιμο τώρα"></span></span>
+    <span class="announce-btn">Πάρ' το τώρα →</span>
   </a>
 
   <div class="topbar">
@@ -1369,21 +1369,21 @@
       <span class="topbar-brand-full">Σεμινάριο Β Θεμάτων Φυσικής</span>
       <span class="topbar-brand-short">Β Θέματα</span>
     </a>
-    <a href="#" data-buy class="btn btn-primary topbar-cta" data-template="{PRICE} · Κλείδωσέ το"></a>
+    <a href="#" data-buy class="btn btn-primary topbar-cta" data-template="{PRICE} · Πάρ' το τώρα"></a>
   </div>
 
   <section id="hero">
     <div class="container">
       <a href="/resources-mathites" class="back-link fade-in">← Πίσω στο Υλικό για Μαθητές</a>
       <div class="hero-badges fade-in">
-        <span class="section-label">Προπώληση · Γ' Λυκείου</span>
+        <span class="section-label">Διαθέσιμο τώρα · Γ' Λυκείου</span>
       </div>
       <div class="hero-grid">
         <div class="hero-content">
           <h1 class="hero-title fade-in">Λύσε κάθε Β Θέμα Φυσικής με τα ίδια βήματα</h1>
           <p class="hero-sub fade-in">Σεμινάριο περίπου 2 ωρών για τη Γ' Λυκείου. Μαθαίνεις να βλέπεις τις παγίδες που στήνει ο εξεταστής και να γράφεις αιτιολόγηση που παίρνει όλες τις μονάδες.</p>
-          <p class="hero-sub-note fade-in" style="color: var(--accent); font-weight: 600; margin-bottom: 1rem;">✓ 30 μαθητές έκλεισαν ήδη θέση στην προπώληση</p>
-          <a href="#" data-buy class="btn btn-primary btn-large hero-buy fade-in" data-template="Κλείδωσε θέση με {PRICE}"></a>
+          <p class="hero-sub-note fade-in" style="color: var(--accent); font-weight: 600; margin-bottom: 1rem;">✓ 35+ μαθητές το έχουν ήδη</p>
+          <a href="#" data-buy class="btn btn-primary btn-large hero-buy fade-in" data-template="Πάρ' το τώρα με {PRICE}"></a>
           <p class="hero-gift fade-in">🎁 Δώρο ο Οδηγός Επιβίωσης Φυσικής (αξίας 9,99€)</p>
           <p class="hero-sub-note fade-in" data-early-bird-only>29€ μόνο για 15 θέσεις ή μέχρι 5 Δεκεμβρίου. Μετά 39€.</p>
         </div>
@@ -1530,21 +1530,21 @@
         <div class="curriculum-item fade-in">
           <span class="curriculum-num">02</span>
           <div class="curriculum-text">
-            <h4>Παίρνεις αμέσως τον Οδηγό Επιβίωσης</h4>
-            <p>Μόλις πληρώσεις, ανοίγει σελίδα για να τον κατεβάσεις, δώρο μαζί με το σεμινάριο.</p>
+            <h4>Ανοίγεις αμέσως το σεμινάριο</h4>
+            <p>Μόλις πληρώσεις, ανοίγει σελίδα με το link του φακέλου. Το ίδιο link έρχεται και στο email σου.</p>
           </div>
         </div>
         <div class="curriculum-item fade-in">
           <span class="curriculum-num">03</span>
           <div class="curriculum-text">
-            <h4>Αρχές Δεκεμβρίου έρχεται το σεμινάριο</h4>
-            <p>Ένα email με link σε φάκελο Google Drive: αριθμημένα βίντεο, ένα για κάθε θέμα (θεωρία, παγίδες, λυμένα θέματα), περίπου 2 ώρες συνολικά, και το PDF με όλες τις σημειώσεις. Τα βλέπεις όσες φορές θέλεις, για πάντα.</p>
+            <h4>Τι έχει ο φάκελος</h4>
+            <p>1 – Βίντεο: αριθμημένα, ένα για κάθε θέμα (θεωρία, παγίδες, λυμένα θέματα), περίπου 2 ώρες συνολικά. 2 – Σημειώσεις: το PDF με όλες τις σημειώσεις. 3 – Δώρα: ο Οδηγός Επιβίωσης Φυσικής, «Τα 7 Λάθη» και το Φυλλάδιο Β Θεμάτων Εξάσκησης. Τα βλέπεις όσες φορές θέλεις, για πάντα.</p>
           </div>
         </div>
       </div>
 
       <div class="after-purchase-cta fade-in">
-        <a href="#" data-buy class="btn btn-primary" data-template="Κλείδωσε θέση με {PRICE}"></a>
+        <a href="#" data-buy class="btn btn-primary" data-template="Πάρ' το τώρα με {PRICE}"></a>
       </div>
     </div>
   </section>
@@ -1661,11 +1661,19 @@
           </li>
           <li>
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-            <span>Bonus: Οδηγός Επιβίωσης Φυσικής, αμέσως μετά την πληρωμή</span>
+            <span>Bonus: Οδηγός Επιβίωσης Φυσικής</span>
+          </li>
+          <li>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            <span>Bonus: Φυλλάδιο Β Θεμάτων Εξάσκησης</span>
+          </li>
+          <li>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+            <span>Άμεση πρόσβαση μόλις πληρώσεις</span>
           </li>
         </ul>
 
-        <a href="#" data-buy class="btn btn-primary btn-large" data-template="Κλείδωσε θέση με {PRICE}"></a>
+        <a href="#" data-buy class="btn btn-primary btn-large" data-template="Πάρ' το τώρα με {PRICE}"></a>
 
         <p class="price-fine">Εφάπαξ πληρωμή με κάρτα, Apple Pay ή Google Pay.<span data-early-bird-only data-template=" Όταν γεμίσουν οι 15 θέσεις ή στις 5 Δεκεμβρίου, η τιμή γίνεται {OLD_PRICE}."></span></p>
       </div>
@@ -1678,11 +1686,6 @@
       <h2 class="fade-in">Πριν αποφασίσεις</h2>
 
       <div class="fade-in">
-        <details class="accordion-item">
-          <summary>Γιατί προπώληση;<span class="accordion-icon">+</span></summary>
-          <p class="accordion-a">Η μέθοδος υπάρχει ήδη: τη δουλεύω με τους μαθητές μου στα ιδιαίτερα. Αυτές τις εβδομάδες τη γράφω σε βίντεο, και όσοι κλείνουν θέση νωρίς την παίρνουν στη χαμηλότερη τιμή. Μέχρι να έρθει, έχεις αμέσως τον Οδηγό Επιβίωσης.</p>
-        </details>
-
         <details class="accordion-item">
           <summary>Είναι live;<span class="accordion-icon">+</span></summary>
           <p class="accordion-a">Όχι, είναι ηχογραφημένο. Το βλέπεις όποτε θέλεις και ανοίγεις κατευθείαν το βίντεο του θέματος που χρειάζεσαι.</p>
@@ -1705,7 +1708,7 @@
 
         <details class="accordion-item">
           <summary>Γίνεται επιστροφή χρημάτων;<span class="accordion-icon">+</span></summary>
-          <p class="accordion-a">Όχι. Γι' αυτό σου λέω από πριν ακριβώς τι περιέχει, πότε έρχεται και τι παίρνεις αμέσως.</p>
+          <p class="accordion-a">Όχι. Γι' αυτό σου λέω από πριν ακριβώς τι περιέχει. Το παίρνεις αμέσως μετά την πληρωμή.</p>
         </details>
       </div>
 
@@ -1720,7 +1723,7 @@
       <h2><span class="final-cta-line">Μία μέθοδος.</span><span class="final-cta-line">Κάθε Β&nbsp;Θέμα.</span><span class="final-cta-line final-cta-line--accent">Όλες οι μονάδες.</span></h2>
       <p class="final-cta-note fade-in" data-early-bird-only style="color: var(--accent); font-weight: 600; margin-bottom: 0.5rem;" data-template="30 μαθητές μέσα σε 12 μέρες. Τώρα άνοιξαν 15 θέσεις στα {PRICE}."></p>
       <p class="final-cta-note fade-in" data-early-bird-only data-template="15 θέσεις στα {PRICE} ή μέχρι 5 Δεκεμβρίου. Μετά η τιμή γίνεται {OLD_PRICE}."></p>
-      <a href="#" data-buy class="btn btn-primary final-cta-btn" data-template="Κλείδωσε θέση με {PRICE}"></a>
+      <a href="#" data-buy class="btn btn-primary final-cta-btn" data-template="Πάρ' το τώρα με {PRICE}"></a>
     </div>
   </section>
 
@@ -1732,7 +1735,7 @@
   </footer>
 
   <div class="sticky-buy">
-    <a href="#" data-buy class="btn btn-primary" data-template="Κλείδωσε με {PRICE}"></a>
+    <a href="#" data-buy class="btn btn-primary" data-template="Πάρ' το με {PRICE}"></a>
   </div>
 
   <div class="img-lightbox" id="img-lightbox" aria-hidden="true">
