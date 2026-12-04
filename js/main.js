@@ -1,12 +1,13 @@
 gsap.registerPlugin(ScrollTrigger);
 
 // ── Hero fade in on load ──────────────────────────────────────────
-const heroTl = gsap.timeline({ delay: 0.1 });
+const heroTl = gsap.timeline();
 heroTl
-  .from('.hero-eyebrow',  { opacity: 0, y: 12, duration: 0.5, ease: 'power3.out' })
-  .from('.hero-title',    { opacity: 0, y: 28, duration: 0.7, ease: 'power3.out' }, '-=0.2')
-  .from('.hero-sub',      { opacity: 0, y: 16, duration: 0.6, ease: 'power3.out' }, '-=0.3')
-  .from('.hero-buttons',  { opacity: 0, y: 16, duration: 0.5, ease: 'power3.out' }, '-=0.25');
+  .from('.hero-title',    { opacity: 0, y: 20, duration: 0.4, ease: 'power3.out' }, 0)
+  .from('.hero-eyebrow',  { opacity: 0, y: 10, duration: 0.35, ease: 'power3.out' }, 0)
+  .from('.hero-sub',      { opacity: 0, y: 12, duration: 0.4, ease: 'power3.out' }, 0.1)
+  .from('.hero-buttons',  { opacity: 0, y: 12, duration: 0.4, ease: 'power3.out' }, 0.15)
+  .from('.hero-photo',    { opacity: 0, scale: 0.97, duration: 0.4, ease: 'power3.out' }, 0.1);
 
 // ── ScrollTrigger fade-ins with stagger for grids ─────────────────
 gsap.utils.toArray('.services-grid .card').forEach((el, i) => {
@@ -66,7 +67,7 @@ navLinks.querySelectorAll('a').forEach(link => {
 // ── Glass nav glider (IntersectionObserver) ───────────────────────
 const glider      = document.getElementById('nav-glider');
 const navLinkEls  = document.querySelectorAll('#nav-links li');
-const sectionIds  = ['about', 'services', 'resources-teaser', 'contact'];
+const sectionIds  = ['about', 'services', 'resources-teaser', 'testimonials', 'contact'];
 const sections    = sectionIds.map(id => document.getElementById(id));
 
 const moveGlider = (index) => {

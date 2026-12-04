@@ -2,6 +2,7 @@
 <html lang="el">
 <head>
   <meta charset="UTF-8" />
+  <script src="/assets/testimonials.js"></script>
   <script>
     const SEMINARIO_CONFIG = {
       PRICE: "29€",
@@ -11,41 +12,7 @@
       EARLY_BIRD: false,
       PREVIEW_VIDEO_URL: "",
       HERO_VIDEO_URL: "",
-      TESTIMONIALS: [
-        {
-          text: "Ο κύριος Κωνσταντίνος με βοήθησε να καταλάβω ότι η Φυσική δεν είναι απλά παπαγαλία. Με τη μέθοδό του πήγα από το 12 στο 18!",
-          name: "Μαρία Κ.",
-          detail: "Γ' Λυκείου",
-          highlight: "από το 12 στο 18"
-        },
-        {
-          text: "Πήρα με δισταγμό τον Οδηγό Επιβίωσης στη Φυσική, αλλά τελικά το παιδί μου βοηθήθηκε πολύ στις Πανελλήνιες του 2026.",
-          name: "Παναγιώτης",
-          detail: "πατέρας",
-          highlight: "βοηθήθηκε πολύ στις Πανελλήνιες του 2026"
-        },
-        {
-          text: "Ο κ. Κωνσταντίνος σε κάνει να καταλαβαίνεις ότι η Φυσική δεν είναι μόνο τύποι, αλλά βρίσκει εφαρμογές παντού. Πήγα από το 9 στο 16.",
-          name: "Κώστας",
-          detail: "Γ' Λυκείου",
-          highlight: "από το 9 στο 16"
-        },
-        {
-          text: "Αν και νέος, ο Κωνσταντίνος εμπνέει μια σιγουριά και κάνει τα παιδιά να προσπαθήσουν περισσότερο.",
-          name: "Γιώργος",
-          detail: "πατέρας"
-        },
-        {
-          text: "Στην αρχή ήμουν διστακτική με τα online μαθήματα, αλλά ο μικρός τα έχει λατρέψει. Οι μετακινήσεις πέρα-δώθε σταμάτησαν, κάτι πολύ σημαντικό για εμάς. Αυτό που ξεχωρίζω είναι η οργάνωσή του, τόσο στο μάθημα όσο και στη συνεργασία μας.",
-          name: "Κατερίνα",
-          detail: "μητέρα"
-        },
-        {
-          text: "Κάνουμε μάθημα με τον Κωνσταντίνο από παλιά, όταν δίδασκε ακόμα δια ζώσης. Πλέον συνεχίζουμε online λόγω της μετακόμισής του. Η μικρή μου δεν δέχεται άλλον καθηγητή και μετράει πολύ τη γνώμη του.",
-          name: "Ορέστης",
-          detail: "πατέρας"
-        }
-      ],
+      TESTIMONIALS: window.TESTIMONIALS,
       EXAMPLE: { bad: "", good: "" }
     };
 
@@ -837,166 +804,6 @@
       color: var(--text);
     }
 
-    #testimonials .container {
-      max-width: 980px;
-    }
-
-    .testimonial-carousel {
-      position: relative;
-      height: 320px;
-      perspective: 1200px;
-      overflow: hidden;
-      touch-action: pan-y;
-    }
-
-    .carousel-track {
-      position: relative;
-      width: 100%;
-      height: 100%;
-    }
-
-    .carousel-card {
-      position: absolute;
-      top: 50%;
-      left: 50%;
-      width: min(520px, 78vw);
-      height: 100%;
-      transform: translate(-50%, -50%);
-      transition: transform 0.6s ease, opacity 0.6s ease, filter 0.6s ease;
-      cursor: pointer;
-    }
-
-    .carousel-card[data-pos="active"] {
-      transform: translate(-50%, -50%) scale(1);
-      opacity: 1;
-      filter: none;
-      z-index: 3;
-      cursor: default;
-      pointer-events: auto;
-    }
-
-    .carousel-card[data-pos="prev"] {
-      transform: translate(-50%, -50%) translateX(-78%) translateZ(-140px) rotateY(24deg) scale(0.8);
-      opacity: 0.5;
-      filter: blur(1px);
-      z-index: 2;
-      pointer-events: auto;
-    }
-
-    .carousel-card[data-pos="next"] {
-      transform: translate(-50%, -50%) translateX(78%) translateZ(-140px) rotateY(-24deg) scale(0.8);
-      opacity: 0.5;
-      filter: blur(1px);
-      z-index: 2;
-      pointer-events: auto;
-    }
-
-    .carousel-card[data-pos="hidden"] {
-      transform: translate(-50%, -50%) translateZ(-280px) scale(0.6);
-      opacity: 0;
-      z-index: 1;
-      pointer-events: none;
-    }
-
-    .carousel-card .card {
-      height: 100%;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-    }
-
-    .carousel-arrow {
-      position: absolute;
-      top: 50%;
-      transform: translateY(-50%);
-      z-index: 4;
-      width: 44px;
-      height: 44px;
-      border-radius: 50%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      background: rgba(16, 26, 48, 0.7);
-      border: 1px solid rgba(0, 180, 216, 0.25);
-      color: var(--accent);
-      cursor: pointer;
-      transition: border-color 0.2s ease, background 0.2s ease;
-    }
-
-    .carousel-arrow:hover {
-      border-color: rgba(0, 180, 216, 0.6);
-      background: rgba(16, 26, 48, 0.9);
-    }
-
-    .carousel-arrow--prev {
-      left: 0;
-    }
-
-    .carousel-arrow--next {
-      right: 0;
-    }
-
-    .carousel-dots {
-      display: flex;
-      justify-content: center;
-      gap: 0.5rem;
-      margin-top: 1.5rem;
-    }
-
-    .carousel-dot {
-      width: 9px;
-      height: 9px;
-      border-radius: 50%;
-      background: var(--border);
-      border: none;
-      padding: 0;
-      cursor: pointer;
-      transition: background 0.3s ease, transform 0.3s ease;
-    }
-
-    .carousel-dot.is-active {
-      background: var(--accent);
-      transform: scale(1.2);
-    }
-
-    .testimonial-text {
-      color: var(--text);
-      font-size: 0.98rem;
-      line-height: 1.7;
-      margin-bottom: 1.1rem;
-    }
-
-    .testimonial-text strong {
-      color: var(--accent);
-      font-weight: 700;
-    }
-
-    .testimonial-footer {
-      display: flex;
-      align-items: center;
-      gap: 0.75rem;
-    }
-
-    .testimonial-avatar {
-      width: 40px;
-      height: 40px;
-      border-radius: 50%;
-      object-fit: cover;
-      flex-shrink: 0;
-    }
-
-    .testimonial-name {
-      font-family: 'Space Grotesk', sans-serif;
-      font-weight: 600;
-      font-size: 0.9rem;
-      color: var(--text);
-    }
-
-    .testimonial-detail {
-      color: var(--muted);
-      font-size: 0.8rem;
-    }
-
     #who-for .container {
       max-width: 900px;
     }
@@ -1288,22 +1095,6 @@
         grid-template-columns: 1fr;
       }
 
-      .testimonial-carousel {
-        height: 360px;
-      }
-
-      .carousel-card {
-        width: min(420px, 86vw);
-      }
-
-      .carousel-card[data-pos="prev"] {
-        transform: translate(-50%, -50%) translateX(-68%) translateZ(-110px) rotateY(20deg) scale(0.82);
-      }
-
-      .carousel-card[data-pos="next"] {
-        transform: translate(-50%, -50%) translateX(68%) translateZ(-110px) rotateY(-20deg) scale(0.82);
-      }
-
       .example-grid {
         grid-template-columns: 1fr;
       }
@@ -1374,7 +1165,7 @@
 
   <section id="hero">
     <div class="container">
-      <a href="/resources-mathites" class="back-link fade-in">← Πίσω στο Υλικό για Μαθητές</a>
+      <a href="/resources" class="back-link fade-in">← Πίσω στο Υλικό &amp; Σεμινάρια</a>
       <div class="hero-badges fade-in">
         <span class="section-label">Διαθέσιμο τώρα · Γ' Λυκείου</span>
       </div>
@@ -1909,158 +1700,6 @@
         }
       }
 
-      var testimonialsSection = document.getElementById('testimonials');
-      var carousel = document.getElementById('testimonial-carousel');
-      var carouselTrack = document.getElementById('carousel-track');
-      var carouselDotsWrap = document.getElementById('carousel-dots');
-      var carouselPrevBtn = document.getElementById('carousel-prev');
-      var carouselNextBtn = document.getElementById('carousel-next');
-
-      if (testimonialsSection && carousel && carouselTrack && carouselDotsWrap) {
-        if (!cfg.TESTIMONIALS || cfg.TESTIMONIALS.length === 0) {
-          testimonialsSection.style.display = 'none';
-        } else {
-          var items = cfg.TESTIMONIALS;
-          var total = items.length;
-          var activeIndex = 0;
-          var cardEls = [];
-          var dotEls = [];
-          var isPaused = false;
-          var prefersReducedMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-          function escapeHtml(str) {
-            return str.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-          }
-
-          function highlightText(t) {
-            var safeText = escapeHtml(t.text);
-            if (t.highlight) {
-              var safeHighlight = escapeHtml(t.highlight);
-              safeText = safeText.split(safeHighlight).join('<strong>' + safeHighlight + '</strong>');
-            }
-            return safeText;
-          }
-
-          items.forEach(function (t, i) {
-            var wrap = document.createElement('div');
-            wrap.className = 'carousel-card';
-            wrap.setAttribute('data-index', i);
-            wrap.setAttribute('role', 'group');
-            wrap.setAttribute('aria-label', 'Μαρτυρία ' + (i + 1) + ' από ' + total);
-
-            var card = document.createElement('div');
-            card.className = 'card testimonial-card';
-
-            var text = document.createElement('p');
-            text.className = 'testimonial-text';
-            text.innerHTML = '«' + highlightText(t) + '»';
-            card.appendChild(text);
-
-            var footer = document.createElement('div');
-            footer.className = 'testimonial-footer';
-
-            if (t.image) {
-              var img = document.createElement('img');
-              img.className = 'testimonial-avatar';
-              img.src = t.image;
-              img.alt = t.name || '';
-              footer.appendChild(img);
-            }
-
-            var names = document.createElement('div');
-            var name = document.createElement('p');
-            name.className = 'testimonial-name';
-            name.textContent = t.name || '';
-            names.appendChild(name);
-
-            if (t.detail) {
-              var detail = document.createElement('p');
-              detail.className = 'testimonial-detail';
-              detail.textContent = t.detail;
-              names.appendChild(detail);
-            }
-
-            footer.appendChild(names);
-            card.appendChild(footer);
-            wrap.appendChild(card);
-
-            wrap.addEventListener('click', function () {
-              goTo(i);
-            });
-
-            carouselTrack.appendChild(wrap);
-            cardEls.push(wrap);
-
-            var dot = document.createElement('button');
-            dot.type = 'button';
-            dot.className = 'carousel-dot';
-            dot.setAttribute('aria-label', 'Μαρτυρία ' + (i + 1));
-            dot.addEventListener('click', function () {
-              goTo(i);
-            });
-            carouselDotsWrap.appendChild(dot);
-            dotEls.push(dot);
-          });
-
-          function renderCarousel() {
-            cardEls.forEach(function (el, i) {
-              var offset = (i - activeIndex + total) % total;
-              var pos;
-              if (offset === 0) pos = 'active';
-              else if (offset === 1) pos = 'next';
-              else if (offset === total - 1) pos = 'prev';
-              else pos = 'hidden';
-              el.setAttribute('data-pos', pos);
-            });
-            dotEls.forEach(function (el, i) {
-              el.classList.toggle('is-active', i === activeIndex);
-            });
-          }
-
-          function goTo(index) {
-            activeIndex = ((index % total) + total) % total;
-            renderCarousel();
-          }
-
-          function nextSlide() { goTo(activeIndex + 1); }
-          function prevSlide() { goTo(activeIndex - 1); }
-
-          if (carouselPrevBtn) carouselPrevBtn.addEventListener('click', prevSlide);
-          if (carouselNextBtn) carouselNextBtn.addEventListener('click', nextSlide);
-
-          if (!prefersReducedMotion && total > 1) {
-            setInterval(function () {
-              if (!isPaused) nextSlide();
-            }, 5000);
-          }
-
-          carousel.addEventListener('mouseenter', function () { isPaused = true; });
-          carousel.addEventListener('mouseleave', function () { isPaused = false; });
-
-          var touchStartX = 0;
-          var touchDeltaX = 0;
-
-          carousel.addEventListener('touchstart', function (e) {
-            isPaused = true;
-            touchStartX = e.touches[0].clientX;
-            touchDeltaX = 0;
-          }, { passive: true });
-
-          carousel.addEventListener('touchmove', function (e) {
-            touchDeltaX = e.touches[0].clientX - touchStartX;
-          }, { passive: true });
-
-          carousel.addEventListener('touchend', function () {
-            if (Math.abs(touchDeltaX) > 40) {
-              if (touchDeltaX < 0) nextSlide();
-              else prevSlide();
-            }
-            isPaused = false;
-          });
-
-          renderCarousel();
-        }
-      }
     })();
 
     (function () {
