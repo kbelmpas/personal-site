@@ -1,13 +1,10 @@
 gsap.registerPlugin(ScrollTrigger);
 
 // ── Hero fade in on load ──────────────────────────────────────────
-const heroTl = gsap.timeline();
-heroTl
-  .from('.hero-title',    { opacity: 0, y: 20, duration: 0.4, ease: 'power3.out' }, 0)
-  .from('.hero-eyebrow',  { opacity: 0, y: 10, duration: 0.35, ease: 'power3.out' }, 0)
-  .from('.hero-sub',      { opacity: 0, y: 12, duration: 0.4, ease: 'power3.out' }, 0.1)
-  .from('.hero-buttons',  { opacity: 0, y: 12, duration: 0.4, ease: 'power3.out' }, 0.15)
-  .from('.hero-photo',    { opacity: 0, scale: 0.97, duration: 0.4, ease: 'power3.out' }, 0.1);
+const heroEls = gsap.utils.toArray('#hero .hero-eyebrow, #hero .hero-title, #hero .hero-sub, #hero .hero-buttons, #hero .hero-photo');
+if (heroEls.length) {
+  gsap.from(heroEls, { opacity: 0, y: 12, duration: 0.35, stagger: 0.05, ease: 'power3.out', clearProps: 'opacity,transform' });
+}
 
 // ── ScrollTrigger fade-ins with stagger for grids ─────────────────
 gsap.utils.toArray('.services-grid .card').forEach((el, i) => {

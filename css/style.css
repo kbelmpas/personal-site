@@ -2728,7 +2728,12 @@ footer.site-footer {
   }
 
   .hero-photo img {
-    max-width: 320px;
+    width: 100%;
+    max-width: none;
+    max-height: 320px;
+    aspect-ratio: auto;
+    object-fit: cover;
+    object-position: top;
   }
 
   #stats-strip {
