@@ -732,6 +732,11 @@ section {
   background: var(--bg);
 }
 
+#ebook-landing h1 {
+  font-size: clamp(2rem, 4vw, 3rem);
+  margin-bottom: 1.5rem;
+}
+
 #ebook-landing .container {
   max-width: 820px;
 }
