@@ -64,7 +64,7 @@ navLinks.querySelectorAll('a').forEach(link => {
 // ── Glass nav glider (IntersectionObserver) ───────────────────────
 const glider      = document.getElementById('nav-glider');
 const navLinkEls  = document.querySelectorAll('#nav-links li');
-const sectionIds  = ['about', 'services', 'resources-teaser', 'testimonials', 'contact'];
+const sectionIds  = ['services', 'resources-teaser', 'testimonials', 'about', 'contact'];
 const sections    = sectionIds.map(id => document.getElementById(id));
 
 const moveGlider = (index) => {
@@ -75,19 +75,28 @@ const moveGlider = (index) => {
   glider.classList.add('visible');
 };
 
-const sectionObserver = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      const idx = sectionIds.indexOf(entry.target.id);
-      if (idx !== -1) moveGlider(idx);
-    }
-  });
-}, {
-  rootMargin: '-30% 0px -65% 0px',
-  threshold: 0,
-});
+const hideGlider = () => glider.classList.remove('visible');
 
-sections.forEach(s => { if (s) sectionObserver.observe(s); });
+const updateGlider = () => {
+  if (!glider || !navLinkEls.length) return;
+  const line = window.innerHeight * 0.35;
+  let active = -1;
+  sections.forEach((s, i) => {
+    if (s && s.getBoundingClientRect().top <= line) active = i;
+  });
+  if (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4) active = sectionIds.length - 1;
+  if (active === -1) hideGlider(); else moveGlider(active);
+};
+
+let gliderTick = false;
+window.addEventListener('scroll', () => {
+  if (gliderTick) return;
+  gliderTick = true;
+  requestAnimationFrame(() => { updateGlider(); gliderTick = false; });
+}, { passive: true });
+window.addEventListener('resize', updateGlider);
+window.addEventListener('load', updateGlider);
+updateGlider();
 
 // ── Cyber toggle → dark/light mode ───────────────────────────────
 const cyberInput = document.getElementById('cyber-toggle-input');
