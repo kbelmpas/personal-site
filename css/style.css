@@ -2772,3 +2772,12 @@ footer.site-footer {
     text-align: center;
   }
 }
+
+.resource-thumb--cover {
+  height: auto;
+  aspect-ratio: 1200 / 520;
+}
+
+.resource-thumb--cover img {
+  object-fit: contain;
+}
