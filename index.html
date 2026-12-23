@@ -16,334 +16,132 @@
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Κωνσταντίνος Μπέλμπας","alternateName":"Konstantinos Belmpas","jobTitle":"Καθηγητής Φυσικής","url":"https://kbelmpas.gr","image":"https://kbelmpas.gr/assets/kostas-hero.jpg.webp","sameAs":["https://instagram.com/kbelmpas","https://www.tiktok.com/@kbelmpas","https://linkedin.com/in/konstantinos-belmpas"]}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/home.css" />
 </head>
 <body>
 
-  <!-- ═══════════════════════════════ NAV ═══════════════════════════════ -->
-  <nav id="navbar">
-    <div class="nav-container">
-      <a href="#hero" class="nav-brand">
-        <span class="nav-name">Κωνσταντίνος Μπέλμπας</span>
-        <span class="nav-subtitle">Καθηγητής Φυσικής Πανελληνίων</span>
-      </a>
-      <div class="nav-right">
-        <div class="glass-radio-group" id="glass-nav">
-          <div class="glass-glider" id="nav-glider"></div>
-          <ul class="nav-links" id="nav-links">
-            <li><a href="#services">Υπηρεσίες</a></li>
-            <li><a href="#resources-teaser">Υλικό</a></li>
-            <li><a href="#testimonials">Μαρτυρίες</a></li>
-            <li><a href="#about">Ποιος Είμαι</a></li>
-            <li><a href="#contact">Επικοινωνία</a></li>
-          </ul>
-        </div>
-        <div class="cyber-toggle-wrapper">
-          <input type="checkbox" class="cyber-toggle-checkbox" id="cyber-toggle-input" aria-label="Toggle dark/light mode">
-          <label class="cyber-toggle" for="cyber-toggle-input">
-            <div class="cyber-toggle-track">
-              <div class="cyber-toggle-track-glow"></div>
-            </div>
-            <div class="cyber-toggle-thumb">
-              <div class="cyber-toggle-thumb-icon">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L3 14h9l-1 8 10-12h-9z"/></svg>
-              </div>
-            </div>
-          </label>
-        </div>
-        <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
-          <span></span><span></span><span></span>
-        </button>
-      </div>
-    </div>
-  </nav>
+  <header class="wrap top">
+    <a href="#hero" class="top-name">Κωνσταντίνος Μπέλμπας</a>
+    <nav class="top-nav" aria-label="Κύριο μενού">
+      <a href="#services">Μαθήματα και υλικό</a>
+      <a href="#about">Ποιος είμαι</a>
+      <a href="#faq-parents">Για γονείς</a>
+      <a href="#contact" class="top-contact">Επικοινωνία</a>
+    </nav>
+  </header>
 
-  <!-- ═══════════════════════════════ HERO ══════════════════════════════ -->
-  <section id="hero" class="hero--split">
-    <div class="hero-blobs" aria-hidden="true">
-      <div class="hero-blob hero-blob--1"></div>
-      <div class="hero-blob hero-blob--2"></div>
-      <div class="hero-blob hero-blob--3"></div>
-    </div>
-    <div class="hero-grid">
-      <div class="hero-content">
-        <p class="hero-eyebrow">ΚΑΘΗΓΗΤΗΣ ΦΥΣΙΚΗΣ 👨‍🏫</p>
-        <h1 class="hero-title">Γράψε <span class="accent">18+</span> στις Πανελλήνιες.</h1>
-        <p class="hero-sub">Δεν με ενδιαφέρει το τωρινό σου επίπεδο.<br>Με ενδιαφέρει πού θέλεις να φτάσεις.</p>
-        <div class="hero-buttons">
-          <a href="/resources" class="btn btn-primary">Δες το υλικό και τα σεμινάρια 📕</a>
-          <a href="#contact" class="btn btn-outline">Κλείσε ιδιαίτερο μάθημα</a>
-        </div>
-        <p class="hero-sub hero-new" style="margin-top:1rem;font-size:1rem;"><a href="/seminario/" style="color:inherit;font-weight:600;text-decoration:underline;">Νέο: Σεμινάριο Β Θεμάτων Φυσικής →</a></p>
-      </div>
-      <div class="hero-photo">
-        <img src="/assets/kostas-hero.jpg.webp" alt="Κωνσταντίνος Μπέλμπας, καθηγητής Φυσικής" width="440" height="550" fetchpriority="high" />
-      </div>
-    </div>
-  </section>
-
-  <!-- ═══════════════════════════ ΛΩΡΙΔΑ ΑΡΙΘΜΩΝ ═══════════════════════ -->
-  <section id="stats-strip">
-    <div class="container">
-      <div class="stats-grid">
-        <div class="stat-item fade-in">
-          <span class="stat-number">8M+</span>
-          <span class="stat-label">views στα social</span>
-        </div>
-        <div class="stat-item fade-in">
-          <span class="stat-number">100+</span>
-          <span class="stat-label">μαθητές</span>
-        </div>
-        <div class="stat-item fade-in">
-          <span class="stat-number">5+ χρόνια</span>
-          <span class="stat-label">διδασκαλίας</span>
-        </div>
-        <div class="stat-item fade-in">
-          <span class="stat-number">Online</span>
-          <span class="stat-label">σε όλη την Ελλάδα</span>
+  <main>
+    <section id="hero" class="wrap hero">
+      <div>
+        <h1>Γράψε <span class="grade">18+<svg aria-hidden="true" viewBox="0 0 200 110" preserveAspectRatio="none" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"><path d="M148 10C96 -4 22 8 8 48C-4 88 62 108 116 102C170 96 202 70 190 40C180 14 130 4 84 12"/></svg></span> στις Πανελλήνιες.</h1>
+        <p class="hero-sub">Δεν με ενδιαφέρει το τωρινό σου επίπεδο. Με ενδιαφέρει πού θέλεις να φτάσεις.</p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-red btn-big">Κλείσε ιδιαίτερο μάθημα</a>
+          <a href="#services" class="link">Δες το υλικό και τα σεμινάρια</a>
         </div>
       </div>
-    </div>
-  </section>
+      <div>
+        <img src="/assets/kostas-hero.jpg.webp" alt="Κωνσταντίνος Μπέλμπας, καθηγητής Φυσικής" width="1024" height="765" fetchpriority="high" />
+        <p class="hero-facts"><strong>5+ χρόνια</strong> διδασκαλίας, <strong>100+ μαθητές</strong>, online σε όλη την Ελλάδα.</p>
+      </div>
+    </section>
 
-  <!-- ════════════════════════════ SERVICES ════════════════════════════ -->
-  <section id="services">
-    <div class="container">
-      <span class="section-label fade-in">Τι Κάνω</span>
-      <div class="services-grid services-grid--three">
+    <section id="services" class="offers">
+      <div class="wrap">
+        <h2>Διάλεξε πώς θα δουλέψουμε</h2>
 
-        <div class="card fade-in">
-          <div class="card-icon">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 016.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 014 19.5v-15A2.5 2.5 0 016.5 2z"/></svg>
+        <article class="offer">
+          <div class="offer-text">
+            <h3>Ιδιαίτερα μαθήματα Φυσικής</h3>
+            <p>Online, από το Γυμνάσιο μέχρι τις Πανελλήνιες. Βρίσκω πού κολλάς και σε βγάζω από εκεί.</p>
           </div>
-          <h3>Ιδιαίτερα Μαθήματα Φυσικής</h3>
-          <p>Διδάσκω Φυσική online, από το Γυμνάσιο μέχρι τις Πανελλήνιες. Κάθε μαθητής έχει διαφορετικό σημείο εκκίνησης. Η δουλειά μου είναι να βρω πού κολλάς και να σε βγάλω από εκεί.</p>
-          <a href="#contact" class="card-link">💬 Κλείσε μάθημα →</a>
-        </div>
-
-        <div class="card fade-in">
-          <div class="card-icon">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
+          <div class="offer-buy">
+            <a href="#contact" class="btn btn-red">Κλείσε μάθημα</a>
           </div>
-          <div class="card-header-row">
+        </article>
+
+        <article class="offer" id="resources-teaser">
+          <div class="offer-text">
             <h3>Σεμινάριο Β Θεμάτων Φυσικής</h3>
-            <span class="badge">ΝΕΟ</span>
+            <p>2 ώρες σε βίντεο για τη Γ' Λυκείου. Σταθερά βήματα για κάθε Β Θέμα. Το έχουν 35+ μαθητές.</p>
           </div>
-          <p>2 ώρες σε βίντεο για τη Γ' Λυκείου. Σταθερά βήματα για κάθε Β Θέμα, οι παγίδες του εξεταστή και αιτιολόγηση που παίρνει όλες τις μονάδες. 29€.</p>
-          <a href="/seminario/" class="card-link">🎯 Δες το σεμινάριο →</a>
-        </div>
+          <div class="offer-buy">
+            <span class="price">29€</span>
+            <a href="/seminario/" class="btn btn-line">Δες το σεμινάριο</a>
+          </div>
+        </article>
 
-        <div class="card fade-in">
-          <div class="card-icon">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="11" width="18" height="10" rx="2"/><circle cx="12" cy="5" r="2"/><path d="M12 7v4"/><line x1="8" y1="16" x2="8" y2="16"/><line x1="16" y1="16" x2="16" y2="16"/></svg>
-          </div>
-          <div class="card-header-row">
-            <h3>Newtonaki AI</h3>
-            <span class="badge">Έρχεται σύντομα</span>
-          </div>
-          <p>Ψηφιακός καθηγητής Φυσικής για τις ώρες που δεν είμαι διαθέσιμος.</p>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ═════════════════════════ ΒΙΤΡΙΝΑ ΠΡΟΪΟΝΤΩΝ ═══════════════════════ -->
-  <section id="resources-teaser">
-    <div class="container showcase-container">
-      <span class="section-label fade-in">Υλικό &amp; Σεμινάρια</span>
-      <h2 class="fade-in">Υλικό &amp; Σεμινάρια 🎯</h2>
-      <p class="ebook-bridge fade-in">Η μέθοδος που δουλεύω στα ιδιαίτερα, σε ebook και βίντεο. Τη χρησιμοποιούν ήδη 100+ μαθητές.</p>
-
-      <div class="product-grid">
-
-        <a href="/seminario/" class="resource-card resource-card--featured fade-in">
-          <div class="resource-thumb resource-thumb--img resource-thumb--cover">
-            <img src="/assets/seminario-card.webp" alt="Σεμινάριο Β Θεμάτων Φυσικής: τα βήματα, οι παγίδες και όλες οι μονάδες" loading="lazy" width="1200" height="520" />
-          </div>
-          <div class="resource-body">
-            <span class="resource-badge-featured">Διαθέσιμο τώρα · 35+ μαθητές</span>
-            <h3>Σεμινάριο Β Θεμάτων Φυσικής</h3>
-            <p>2 ώρες σε βίντεο για τη Γ' Λυκείου</p>
-          </div>
-          <div class="resource-footer">
-            <span class="resource-price"><span class="price-new">29€</span></span>
-            <span class="resource-btn">Δες το σεμινάριο →</span>
-          </div>
-        </a>
-
-        <a href="/odigos-epiviosis-fysikis" class="resource-card fade-in">
-          <div class="resource-thumb resource-thumb--img resource-thumb--cover">
-            <img src="/assets/odigos-card.webp" alt="Οδηγός Επιβίωσης Φυσικής" loading="lazy" width="1200" height="520" />
-          </div>
-          <div class="resource-body">
+        <article class="offer">
+          <div class="offer-text">
             <h3>Οδηγός Επιβίωσης Φυσικής</h3>
-            <p>Ψηφιακός οδηγός που βάζει σε τάξη τη μεθοδολογία επίλυσης ασκήσεων. Τον έχουν ήδη 100+ μαθητές.</p>
+            <p>Ψηφιακός οδηγός που βάζει σε τάξη τη μεθοδολογία των ασκήσεων. Τον έχουν 100+ μαθητές.</p>
           </div>
-          <div class="resource-footer">
-            <span class="resource-price"><span class="price-old">24€</span><span class="price-new">9,99€</span></span>
-            <span class="resource-btn">Δες τον Οδηγό →</span>
+          <div class="offer-buy">
+            <span class="price"><s>24€</s>9,99€</span>
+            <a href="/odigos-epiviosis-fysikis" class="btn btn-line">Δες τον Οδηγό</a>
           </div>
-        </a>
-
+        </article>
       </div>
+    </section>
 
-      <p class="showcase-teacher-link fade-in"><a href="/resources#kathigites">Είσαι καθηγητής; Δες το υλικό για καθηγητές →</a></p>
-    </div>
-  </section>
+    <section id="testimonials" class="wrap quotes">
+      <h2>Τι λένε μαθητές και γονείς</h2>
+      <div class="quote-grid" id="quote-grid"></div>
+      <button type="button" class="link" id="quote-more" aria-controls="quote-grid" aria-expanded="false" hidden></button>
+    </section>
 
-  <!-- ═════════════════════════════ ΜΑΡΤΥΡΙΕΣ ═══════════════════════════ -->
-  <section id="testimonials">
-    <div class="container">
-      <span class="section-label fade-in">Μαρτυρίες</span>
-      <h2 class="fade-in">Τι λένε μαθητές και γονείς</h2>
-
-      <div class="testimonial-carousel fade-in" id="testimonial-carousel">
-        <div class="carousel-track" id="carousel-track"></div>
-        <button type="button" class="carousel-arrow carousel-arrow--prev" id="carousel-prev" aria-label="Προηγούμενη μαρτυρία">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="15 18 9 12 15 6"/></svg>
-        </button>
-        <button type="button" class="carousel-arrow carousel-arrow--next" id="carousel-next" aria-label="Επόμενη μαρτυρία">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 18 15 12 9 6"/></svg>
-        </button>
+    <section class="info">
+      <div class="wrap">
+        <div id="about">
+          <h2>Ποιος είμαι</h2>
+          <p>Είμαι ο Κωνσταντίνος, τελειόφοιτος Φυσικής στο ΕΚΠΑ. Διδάσκω Φυσική Πανελληνίων 5+ χρόνια, online, σε μαθητές απ' όλη την Ελλάδα. Ο στόχος μου είναι ένας: να γράψεις 18+.</p>
+          <p>Τώρα φτιάχνω το Newtonaki AI, έναν ψηφιακό καθηγητή Φυσικής για τις ώρες που δεν είμαι διαθέσιμος.</p>
+        </div>
+        <div id="faq-parents">
+          <h2>Ερωτήσεις γονέων</h2>
+          <details>
+            <summary>Πώς γίνεται το online μάθημα;</summary>
+            <p>Το μάθημα γίνεται στο Google Meet. Γράφω ζωντανά σε tablet και ο μαθητής βλέπει την οθόνη μου σαν πίνακα, κάνει ερωτήσεις και λύνουμε ασκήσεις μαζί. Χρειάζεται μόνο υπολογιστής ή tablet με σύνδεση στο internet.</p>
+          </details>
+          <details>
+            <summary>Πόσο κοστίζει ένα μάθημα;</summary>
+            <p>Για την τιμή και το πρόγραμμα, στείλτε μου μήνυμα στο Instagram ή στο kbelmpas@gmail.com με την τάξη του παιδιού. Η πληρωμή γίνεται μία φορά τον μήνα, με τραπεζική μεταφορά ή IRIS.</p>
+          </details>
+          <details>
+            <summary>Πώς ξεκινάμε;</summary>
+            <p>Στείλτε μου μήνυμα με την τάξη και τον στόχο του μαθητή. Κανονίζουμε μέρα και ώρα, και το πρώτο μάθημα γίνεται κανονικά στο Google Meet.</p>
+          </details>
+        </div>
       </div>
-      <div class="carousel-dots" id="carousel-dots"></div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ══════════════════════════════ ABOUT ══════════════════════════════ -->
-  <section id="about">
-    <div class="container about-grid">
-      <div class="about-photo fade-in">
-        <img src="/assets/kostas-hero.jpg.webp" alt="Κωνσταντίνος Μπέλμπας" loading="lazy" />
+    <section id="contact" class="contact">
+      <div class="wrap">
+        <div class="contact-text">
+          <h2>Ας μιλήσουμε</h2>
+          <p>Για ιδιαίτερα, στείλε μου μήνυμα στο Instagram ή email με την τάξη σου και τον βαθμό που θέλεις να γράψεις.</p>
+        </div>
+        <div class="contact-links">
+          <a href="https://ig.me/m/kbelmpas" target="_blank" rel="noopener" class="btn">Κλείσε μάθημα στο Instagram</a>
+          <a href="mailto:kbelmpas@gmail.com" class="contact-mail">kbelmpas@gmail.com</a>
+        </div>
       </div>
-      <div class="about-content fade-in">
-        <span class="section-label">Ποιος Είμαι</span>
-        <h2>Κωνσταντίνος Μπέλμπας</h2>
-        <p class="about-text">
-          Είμαι ο Κωνσταντίνος, τελειόφοιτος Φυσικής στο ΕΚΠΑ. Διδάσκω Φυσική Πανελληνίων 5+ χρόνια, online, σε μαθητές απ' όλη την Ελλάδα. Ο στόχος μου είναι ένας: να γράψεις 18+.
-        </p>
-        <p class="about-text">
-          Έχω φτιάξει τον «Οδηγό Επιβίωσης Φυσικής» και το Σεμινάριο Β Θεμάτων. Τα έχουν πάρει 100+ μαθητές.
-        </p>
-        <p class="about-text">
-          Τώρα φτιάχνω το Newtonaki AI, έναν ψηφιακό καθηγητή Φυσικής για τις ώρες που δεν είμαι διαθέσιμος.
-        </p>
-      </div>
-    </div>
-  </section>
+    </section>
+  </main>
 
-  <!-- ═══════════════════════════ FAQ ΓΟΝΕΩΝ ════════════════════════════ -->
-  <section id="faq-parents">
-    <div class="container">
-      <span class="section-label fade-in">Για Γονείς</span>
-      <h2 class="fade-in">Συχνές ερωτήσεις</h2>
-
-      <div class="fade-in">
-        <details class="accordion-item">
-          <summary>Πώς γίνεται το online μάθημα;<span class="accordion-icon">+</span></summary>
-          <p class="accordion-a">Το μάθημα γίνεται στο Google Meet. Γράφω ζωντανά σε tablet και ο μαθητής βλέπει την οθόνη μου σαν πίνακα, κάνει ερωτήσεις και λύνουμε ασκήσεις μαζί. Χρειάζεται μόνο υπολογιστής ή tablet με σύνδεση στο internet.</p>
-        </details>
-
-        <details class="accordion-item">
-          <summary>Πόσο κοστίζει ένα μάθημα;<span class="accordion-icon">+</span></summary>
-          <p class="accordion-a">Για την τιμή και το πρόγραμμα, στείλτε μου μήνυμα στο Instagram ή στο kbelmpas@gmail.com με την τάξη του παιδιού. Η πληρωμή γίνεται μία φορά τον μήνα, με τραπεζική μεταφορά ή IRIS.</p>
-        </details>
-
-        <details class="accordion-item">
-          <summary>Πώς ξεκινάμε;<span class="accordion-icon">+</span></summary>
-          <p class="accordion-a">Στείλτε μου μήνυμα με την τάξη και τον στόχο του μαθητή. Κανονίζουμε μέρα και ώρα, και το πρώτο μάθημα γίνεται κανονικά στο Google Meet.</p>
-        </details>
-      </div>
-    </div>
-  </section>
-
-  <!-- ════════════════════════════ CONTACT ══════════════════════════════ -->
-  <section id="contact">
-    <div class="container fade-in">
-      <span class="section-label">Επικοινωνία</span>
-      <h2>Ας Μιλήσουμε</h2>
-      <p class="contact-intro">Για ιδιαίτερα, στείλε μου email ή μήνυμα στο Instagram με την τάξη σου και τον βαθμό που θέλεις να γράψεις.</p>
-      <a href="https://ig.me/m/kbelmpas" target="_blank" rel="noopener" class="btn btn-primary btn-large contact-main-btn">Κλείσε μάθημα στο Instagram</a>
-      <div class="contact-links contact-links--small">
-        <a href="mailto:kbelmpas@gmail.com" class="contact-item">
-          <span class="contact-icon">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <rect x="2" y="4" width="20" height="16" rx="2"/>
-              <path d="M2 7l10 7 10-7"/>
-            </svg>
-          </span>
-          <span>kbelmpas@gmail.com</span>
-        </a>
-
-        <a href="https://instagram.com/kbelmpas" target="_blank" rel="noopener" class="contact-item">
-          <span class="contact-icon">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
-              <circle cx="12" cy="12" r="4"/>
-              <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
-            </svg>
-          </span>
-          <span>@kbelmpas — Instagram</span>
-        </a>
-
-        <a href="https://tiktok.com/@kbelmpas" target="_blank" rel="noopener" class="contact-item">
-          <span class="contact-icon">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.27 6.27 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.22 8.22 0 004.82 1.56V6.79a4.85 4.85 0 01-1.05-.1z"/>
-            </svg>
-          </span>
-          <span>@kbelmpas — TikTok</span>
-        </a>
-
-        <a href="https://linkedin.com/in/konstantinos-belmpas" target="_blank" rel="noopener" class="contact-item">
-          <span class="contact-icon">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/>
-              <circle cx="4" cy="4" r="2"/>
-            </svg>
-          </span>
-          <span>Konstantinos Belmpas — LinkedIn</span>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ════════════════════════════ FOOTER ══════════════════════════════ -->
-  <footer class="site-footer">
-    <div class="footer-grid">
-      <div class="footer-col">
-        <h4>Σελίδες</h4>
-        <ul>
-          <li><a href="/">Αρχική</a></li>
-          <li><a href="/seminario/">Σεμινάριο</a></li>
-          <li><a href="/odigos-epiviosis-fysikis">Οδηγός</a></li>
-          <li><a href="/resources">Υλικό</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4>Social</h4>
-        <ul>
-          <li><a href="https://instagram.com/kbelmpas" target="_blank" rel="noopener">Instagram</a></li>
-          <li><a href="https://tiktok.com/@kbelmpas" target="_blank" rel="noopener">TikTok</a></li>
-          <li><a href="https://linkedin.com/in/konstantinos-belmpas" target="_blank" rel="noopener">LinkedIn</a></li>
-          <li><a href="https://youtube.com/@kbelmpas" target="_blank" rel="noopener">YouTube</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4>Νομικά</h4>
-        <ul>
-          <li><a href="/seminario/oroi">Όροι &amp; Απόρρητο</a></li>
-        </ul>
-      </div>
-    </div>
-    <p class="footer-copy">© 2026 Κωνσταντίνος Μπέλμπας</p>
+  <footer class="wrap foot">
+    <a href="/resources">Όλο το υλικό</a>
+    <a href="/resources#kathigites">Για καθηγητές</a>
+    <a href="https://instagram.com/kbelmpas" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://tiktok.com/@kbelmpas" target="_blank" rel="noopener">TikTok</a>
+    <a href="https://youtube.com/@kbelmpas" target="_blank" rel="noopener">YouTube</a>
+    <a href="https://linkedin.com/in/konstantinos-belmpas" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="/seminario/oroi">Όροι και απόρρητο</a>
+    <span>© 2026 Κωνσταντίνος Μπέλμπας</span>
   </footer>
 
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
   <script src="/assets/testimonials.js"></script>
-  <script src="js/main.js"></script>
+  <script src="/js/home.js"></script>
 </body>
 </html>
