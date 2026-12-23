@@ -76,11 +76,11 @@ window.TESTIMONIALS = [
           wrap.setAttribute('aria-label', 'Μαρτυρία ' + (i + 1) + ' από ' + total);
 
           var card = document.createElement('div');
-          card.className = 'card testimonial-card';
+          card.className = 'card testimonial-card' + (t.text.length <= 150 ? ' is-short' : '');
 
           var text = document.createElement('p');
           text.className = 'testimonial-text';
-          text.innerHTML = '«' + highlightText(t) + '»';
+          text.innerHTML = highlightText(t);
           card.appendChild(text);
 
           var footer = document.createElement('div');
