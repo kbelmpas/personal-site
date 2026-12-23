@@ -15,144 +15,83 @@
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/site.css" />
 </head>
 <body>
 
-  <!-- ═══════════════════════════════ NAV ═══════════════════════════════ -->
-  <nav id="navbar">
-    <div class="nav-container">
-      <a href="index.html#hero" class="nav-brand">
-        <span class="nav-name">Κωνσταντίνος Μπέλμπας</span>
-        <span class="nav-subtitle">Καθηγητής Φυσικής Πανελληνίων</span>
-      </a>
-      <div class="nav-right">
-        <div class="glass-radio-group" id="glass-nav">
-          <div class="glass-glider" id="nav-glider"></div>
-          <ul class="nav-links" id="nav-links">
-            <li><a href="/#services">Υπηρεσίες</a></li>
-            <li><a href="/#resources-teaser">Υλικό</a></li>
-            <li><a href="/#testimonials">Μαρτυρίες</a></li>
-            <li><a href="/#about">Ποιος Είμαι</a></li>
-            <li><a href="/#contact">Επικοινωνία</a></li>
-          </ul>
-        </div>
-        <div class="cyber-toggle-wrapper">
-          <input type="checkbox" class="cyber-toggle-checkbox" id="cyber-toggle-input" aria-label="Toggle dark/light mode">
-          <label class="cyber-toggle" for="cyber-toggle-input">
-            <div class="cyber-toggle-track">
-              <div class="cyber-toggle-track-glow"></div>
-            </div>
-            <div class="cyber-toggle-thumb">
-              <div class="cyber-toggle-thumb-icon">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L3 14h9l-1 8 10-12h-9z"/></svg>
-              </div>
-            </div>
-          </label>
-        </div>
-        <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
-          <span></span><span></span><span></span>
-        </button>
+  <header class="site-head">
+    <div class="wrap top">
+      <a href="/" class="top-name">Κωνσταντίνος Μπέλμπας</a>
+      <nav class="top-nav" id="top-nav" aria-label="Κύριο μενού">
+        <a href="/#services">Ιδιαίτερα</a>
+        <a href="/seminario/">Σεμινάριο</a>
+        <a href="/odigos-epiviosis-fysikis">Οδηγός</a>
+        <a href="/#contact" class="top-contact">Επικοινωνία</a>
+      </nav>
+      <span class="nt-badge"><svg viewBox="17 19 66 80" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M50 48C50 40 53 30 58 24"/><path d="M53 34C57 26 68 28 64 36C60 42 53 34 53 34Z" stroke-width="5"/><path d="M50 48C55 38 72 38 76 52C80 64 76 80 64 88C58 93 54 94 50 94C46 94 42 93 36 88C24 80 20 64 24 52C28 38 45 38 50 48Z"/></svg><span><strong>Newtonaki</strong><small>σύντομα</small></span></span>
+      <button type="button" class="menu-btn" id="menu-btn" aria-controls="top-nav" aria-expanded="false" aria-label="Άνοιγμα μενού"><svg class="i-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg><svg class="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="wrap page-hero" id="pain-hero">
+      <a href="resources.html" class="back">← Πίσω στο Υλικό &amp; Σεμινάρια</a>
+      <h1>Πόσες ώρες πέρασες σήμερα μετακινούμενος από σπίτι σε σπίτι, για να βγάλεις τα ίδια χρήματα με χθες;</h1>
+      <p class="hero-sub">Αν διδάσκεις ιδιαίτερα, ξέρεις το πρόβλημα: το εισόδημά σου έχει ταβάνι — όσο κι αν δουλέψεις, εξαρτάται πάντα από το πόσες ώρες μπορείς να αντέξεις σωματικά. Υπάρχει τρόπος να το σπάσεις.</p>
+      <div class="hero-actions">
+        <a href="#pain-final-cta" class="btn btn-red btn-big">Κάν' το δικό σου τώρα 🚀</a>
       </div>
-    </div>
-  </nav>
+      <p class="hero-facts">Για Καθηγητές</p>
+    </section>
 
-  <!-- ═══════════════════════════════ HERO ═══════════════════════════════ -->
-  <section id="pain-hero">
-    <div class="hero-blobs" aria-hidden="true">
-      <div class="hero-blob hero-blob--1"></div>
-      <div class="hero-blob hero-blob--2"></div>
-      <div class="hero-blob hero-blob--3"></div>
-    </div>
-    <div class="container">
-      <a href="resources.html" class="back-link fade-in">← Πίσω στο Υλικό &amp; Σεμινάρια</a>
-
-      <div class="pain-hero-content">
-        <span class="section-label fade-in">Για Καθηγητές</span>
-        <h1 class="pain-hero-title fade-in">Πόσες ώρες πέρασες σήμερα μετακινούμενος από σπίτι σε σπίτι, για να βγάλεις τα ίδια χρήματα με χθες;</h1>
-        <p class="pain-hero-sub fade-in">Αν διδάσκεις ιδιαίτερα, ξέρεις το πρόβλημα: το εισόδημά σου έχει ταβάνι — όσο κι αν δουλέψεις, εξαρτάται πάντα από το πόσες ώρες μπορείς να αντέξεις σωματικά. Υπάρχει τρόπος να το σπάσεις.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- ══════════════════════════════ AGITATION ═══════════════════════════ -->
-  <section id="agitation">
-    <div class="container">
-      <span class="section-label fade-in">Το Πρόβλημα</span>
-      <h2 class="fade-in">Το ξέρεις ήδη</h2>
-
-      <div class="trio-grid">
-        <div class="card fade-in">
-          <div class="trio-icon">🚗</div>
-          <h3>Οι μετακινήσεις σε τρώνε.</h3>
-          <p>Σπίτι-σπίτι, ώρα με την ώρα, χωρίς περιθώριο. Ό,τι κερδίζεις, το πληρώνεις σε κόπωση και χαμένο χρόνο.</p>
-        </div>
-
-        <div class="card fade-in">
-          <div class="trio-icon">💶</div>
-          <h3>Το εισόδημα έχει όριο.</h3>
-          <p>Έχεις 24 ώρες τη μέρα και ένα συγκεκριμένο ωράριο που αντέχεις. Δεν μπορείς να «κλιμακώσεις» κάτι που εξαρτάται 100% από τον χρόνο σου.</p>
-        </div>
-
-        <div class="card fade-in">
-          <div class="trio-icon">🔍</div>
-          <h3>Η εύρεση μαθητών είναι τυχαία.</h3>
-          <p>Word-of-mouth, γνωστοί γνωστών, καμιά φορά μια αγγελία. Καμία σταθερότητα, κάθε χρόνο ξεκινάς σχεδόν από το μηδέν.</p>
+    <section class="band" id="agitation">
+      <div class="wrap sec">
+        <h2>Το ξέρεις ήδη</h2>
+        <div class="grid">
+          <div class="card">
+            <span class="card-icon">🚗</span>
+            <h3>Οι μετακινήσεις σε τρώνε.</h3>
+            <p>Σπίτι-σπίτι, ώρα με την ώρα, χωρίς περιθώριο. Ό,τι κερδίζεις, το πληρώνεις σε κόπωση και χαμένο χρόνο.</p>
+          </div>
+          <div class="card">
+            <span class="card-icon">💶</span>
+            <h3>Το εισόδημα έχει όριο.</h3>
+            <p>Έχεις 24 ώρες τη μέρα και ένα συγκεκριμένο ωράριο που αντέχεις. Δεν μπορείς να «κλιμακώσεις» κάτι που εξαρτάται 100% από τον χρόνο σου.</p>
+          </div>
+          <div class="card">
+            <span class="card-icon">🔍</span>
+            <h3>Η εύρεση μαθητών είναι τυχαία.</h3>
+            <p>Word-of-mouth, γνωστοί γνωστών, καμιά φορά μια αγγελία. Καμία σταθερότητα, κάθε χρόνο ξεκινάς σχεδόν από το μηδέν.</p>
+          </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ═══════════════════════════ TURNING POINT ═══════════════════════════ -->
-  <section class="turning-point">
-    <div class="container">
-      <p class="turning-point-text fade-in">Δεν χρειάζεται να αλλάξεις δουλειά. Χρειάζεται ένας δεύτερος δρόμος εισοδήματος πάνω στο ίδιο πράγμα που ήδη ξέρεις να κάνεις — να διδάσκεις — αλλά χωρίς το ταβάνι των μετακινήσεων και του ωραρίου. <span class="turning-point-payoff">Αυτό έκανα εγώ.</span></p>
-    </div>
-  </section>
+    <section class="wrap sec narrow">
+      <p class="turning">Δεν χρειάζεται να αλλάξεις δουλειά. Χρειάζεται ένας δεύτερος δρόμος εισοδήματος πάνω στο ίδιο πράγμα που ήδη ξέρεις να κάνεις — να διδάσκεις — αλλά χωρίς το ταβάνι των μετακινήσεων και του ωραρίου. <strong>Αυτό έκανα εγώ.</strong></p>
+    </section>
 
-  <!-- ══════════════════════════════ CREDIBILITY ══════════════════════════ -->
-  <section id="credibility">
-    <div class="container">
-      <span class="section-label fade-in">Στοιχεία</span>
-      <h2 class="fade-in">Δεν είναι θεωρία</h2>
-
-      <div class="stats-grid">
-        <div class="stat-item fade-in">
-          <span class="stat-number">8.000.000+</span>
-          <span class="stat-label">views σε όλες τις πλατφόρμες</span>
-        </div>
-        <div class="stat-item fade-in">
-          <span class="stat-number">9.000+</span>
-          <span class="stat-label">ακόλουθοι</span>
-        </div>
-        <div class="stat-item fade-in">
-          <span class="stat-number">🇬🇷</span>
-          <span class="stat-label">Μαθητές σε όλη την Ελλάδα</span>
-        </div>
-        <div class="stat-item fade-in">
-          <span class="stat-number">€1.000+</span>
-          <span class="stat-label">έσοδα από δικά μου ψηφιακά προϊόντα — χωρίς καμία επιπλέον μετακίνηση</span>
-        </div>
+    <section class="wrap sec rule" id="credibility">
+      <h2>Δεν είναι θεωρία</h2>
+      <div class="stats">
+        <div class="stat"><strong>8.000.000+</strong><span>views σε όλες τις πλατφόρμες</span></div>
+        <div class="stat"><strong>9.000+</strong><span>ακόλουθοι</span></div>
+        <div class="stat"><strong>🇬🇷</strong><span>Μαθητές σε όλη την Ελλάδα</span></div>
+        <div class="stat"><strong>€1.000+</strong><span>έσοδα από δικά μου ψηφιακά προϊόντα — χωρίς καμία επιπλέον μετακίνηση</span></div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ═══════════════════════════ WHAT'S INCLUDED ═══════════════════════════ -->
-  <section id="included">
-    <div class="container">
-      <span class="section-label fade-in">Τι Περιλαμβάνει</span>
-      <p class="included-intro fade-in">«Το Σύστημα» δεν είναι θεωρία marketing. Περιλαμβάνει 3 πλήρη ψηφιακά eBooks (PDF) — ακριβώς τα βήματα που ακολούθησα εγώ:</p>
-
-      <div class="trio-grid">
-        <div class="flip-card fade-in">
-          <div class="flip-card-inner">
+    <section class="band" id="included">
+      <div class="wrap sec">
+        <h2>Τι Περιλαμβάνει</h2>
+        <p class="lead">«Το Σύστημα» δεν είναι θεωρία marketing. Περιλαμβάνει 3 πλήρη ψηφιακά eBooks (PDF) — ακριβώς τα βήματα που ακολούθησα εγώ:</p>
+        <div class="grid">
+          <div class="card flip-card" tabindex="0" role="button" aria-label="Το Ξεκίνημα, δες τι περιέχει">
             <div class="flip-card-front">
-              <div class="trio-icon">📘</div>
-              <div class="card-header-row">
-                <h3>Το Ξεκίνημα</h3>
-                <span class="badge">eBook 1</span>
-              </div>
+              <span class="card-icon">📘</span>
+              <span class="chip">eBook 1</span>
+              <h3>Το Ξεκίνημα</h3>
               <p>Το πρώτο σου ψηφιακό προϊόν, έτοιμο για πώληση — θέμα, τιμή, πρώτη διαφήμιση.</p>
               <svg class="flip-hint" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="13" height="13" rx="2.5"/><path d="M8 7V5.5A2.5 2.5 0 0110.5 3H18a3 3 0 013 3v7.5a2.5 2.5 0 01-2.5 2.5H17"/></svg>
             </div>
@@ -160,16 +99,11 @@
               <p>✓ Θέμα &amp; τιμολόγηση &nbsp; ✓ Canva/Docs/Gamma &nbsp; ✓ Πρώτη διαφήμιση</p>
             </div>
           </div>
-        </div>
-
-        <div class="flip-card fade-in">
-          <div class="flip-card-inner">
+          <div class="card flip-card" tabindex="0" role="button" aria-label="Η Ανάπτυξη, δες τι περιέχει">
             <div class="flip-card-front">
-              <div class="trio-icon">📗</div>
-              <div class="card-header-row">
-                <h3>Η Ανάπτυξη</h3>
-                <span class="badge">eBook 2</span>
-              </div>
+              <span class="card-icon">📗</span>
+              <span class="chip">eBook 2</span>
+              <h3>Η Ανάπτυξη</h3>
               <p>Χτίζεις κοινό που βρίσκει μόνο του το ebook σου — χωρίς τύχη, χωρίς word-of-mouth.</p>
               <svg class="flip-hint" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="13" height="13" rx="2.5"/><path d="M8 7V5.5A2.5 2.5 0 0110.5 3H18a3 3 0 013 3v7.5a2.5 2.5 0 01-2.5 2.5H17"/></svg>
             </div>
@@ -177,16 +111,11 @@
               <p>✓ TikTok vs Instagram &nbsp; ✓ Ιδέες content &nbsp; ✓ 3 AI prompts</p>
             </div>
           </div>
-        </div>
-
-        <div class="flip-card fade-in">
-          <div class="flip-card-inner">
+          <div class="card flip-card" tabindex="0" role="button" aria-label="Το Σύστημα, δες τι περιέχει">
             <div class="flip-card-front">
-              <div class="trio-icon">📕</div>
-              <div class="card-header-row">
-                <h3>Το Σύστημα</h3>
-                <span class="badge">eBook 3</span>
-              </div>
+              <span class="card-icon">📕</span>
+              <span class="chip">eBook 3</span>
+              <h3>Το Σύστημα</h3>
               <p>Η δική σου online βιτρίνα — δουλεύει 24/7, ακόμα κι όταν κοιμάσαι.</p>
               <svg class="flip-hint" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="13" height="13" rx="2.5"/><path d="M8 7V5.5A2.5 2.5 0 0110.5 3H18a3 3 0 013 3v7.5a2.5 2.5 0 01-2.5 2.5H17"/></svg>
             </div>
@@ -196,108 +125,83 @@
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ═══════════════════════════════ OUTCOME ══════════════════════════════ -->
-  <section id="outcome">
-    <div class="container">
-      <span class="section-label fade-in">Το Αποτέλεσμα</span>
-      <h2 class="fade-in">Τι θα έχεις μετά</h2>
+    <section class="wrap sec narrow" id="outcome">
+      <h2>Τι θα έχεις μετά</h2>
+      <ol class="steps">
+        <li class="step"><span class="step-num">Μήνας 1</span><p>Το πρώτο σου ψηφιακό προϊόν είναι έτοιμο και τιμολογημένο. Ανεβαίνει το πρώτο σου βίντεο.</p></li>
+        <li class="step"><span class="step-num">Μήνας 3</span><p>Σταθερό content, 2-3 βίντεο τη βδομάδα. Οι πρώτοι άγνωστοι αρχίζουν να σε βρίσκουν και να ρωτάνε.</p></li>
+        <li class="step"><span class="step-num">Μήνας 6</span><p>Έχεις μια online βιτρίνα που δουλεύει μόνη της. Μαθητές σε βρίσκουν χωρίς να τους κυνηγάς, από σημεία που ποτέ δεν θα έφταναν στην πόρτα σου.</p></li>
+      </ol>
+    </section>
 
-      <div class="timeline">
-        <div class="timeline-step fade-in">
-          <span class="timeline-month">Μήνας 1</span>
-          <p>Το πρώτο σου ψηφιακό προϊόν είναι έτοιμο και τιμολογημένο. Ανεβαίνει το πρώτο σου βίντεο.</p>
-        </div>
-
-        <div class="timeline-step fade-in">
-          <span class="timeline-month">Μήνας 3</span>
-          <p>Σταθερό content, 2-3 βίντεο τη βδομάδα. Οι πρώτοι άγνωστοι αρχίζουν να σε βρίσκουν και να ρωτάνε.</p>
-        </div>
-
-        <div class="timeline-step fade-in">
-          <span class="timeline-month">Μήνας 6</span>
-          <p>Έχεις μια online βιτρίνα που δουλεύει μόνη της. Μαθητές σε βρίσκουν χωρίς να τους κυνηγάς, από σημεία που ποτέ δεν θα έφταναν στην πόρτα σου.</p>
-        </div>
+    <section class="red-band" id="pain-final-cta">
+      <div class="wrap">
+        <h2>Ξεκίνα Σήμερα</h2>
+        <p>Δεν χρειάζεται να αλλάξεις τη ζωή σου αύριο. Χρειάζεται να ξεκινήσεις σήμερα με 19€, λιγότερο από μια ώρα μαθήματος.</p>
+        <a href="https://buy.stripe.com/3cIeVfalF0P7dmQb2Q7EQ05" target="_blank" rel="noopener" class="btn btn-big">Κάν' το δικό σου τώρα 🚀</a>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ═══════════════════════════════ FINAL CTA ════════════════════════════ -->
-  <section id="pain-final-cta">
-    <div class="container">
-      <span class="section-label fade-in">Ξεκίνα Σήμερα</span>
-      <p class="final-cta-text fade-in">Δεν χρειάζεται να αλλάξεις τη ζωή σου αύριο. Χρειάζεται να ξεκινήσεις σήμερα με 19€, λιγότερο από μια ώρα μαθήματος.</p>
-      <a href="https://buy.stripe.com/3cIeVfalF0P7dmQb2Q7EQ05" target="_blank" rel="noopener" class="btn btn-primary btn-large fade-in">Κάν' το δικό σου τώρα 🚀</a>
-    </div>
-  </section>
-
-  <!-- ═══════════════════════════════ FAQ ══════════════════════════════════ -->
-  <section id="pain-faq">
-    <div class="container">
-      <span class="section-label fade-in">Συχνές Ερωτήσεις</span>
-      <h2 class="fade-in">Πριν αποφασίσεις</h2>
-
-      <div class="fade-in">
-        <details class="accordion-item">
-          <summary>Χρειάζομαι εμπειρία σε marketing ή τεχνολογία;<span class="accordion-icon">+</span></summary>
-          <p class="accordion-a">Όχι. Ο οδηγός φτιάχτηκε ειδικά για καθηγητές χωρίς τεχνικό ή marketing background — μόνο τη γνώση που ήδη έχεις στο αντικείμενό σου.</p>
+    <section class="wrap sec narrow" id="pain-faq">
+      <h2>Πριν αποφασίσεις</h2>
+      <div>
+        <details>
+          <summary>Χρειάζομαι εμπειρία σε marketing ή τεχνολογία;</summary>
+          <p>Όχι. Ο οδηγός φτιάχτηκε ειδικά για καθηγητές χωρίς τεχνικό ή marketing background — μόνο τη γνώση που ήδη έχεις στο αντικείμενό σου.</p>
         </details>
-
-        <details class="accordion-item">
-          <summary>Λειτουργεί μόνο για Φυσική, ή και για άλλα μαθήματα;<span class="accordion-icon">+</span></summary>
-          <p class="accordion-a">Λειτουργεί για οποιοδήποτε μάθημα/αντικείμενο. Οι αρχές είναι ίδιες ανεξαρτήτως ύλης.</p>
+        <details>
+          <summary>Λειτουργεί μόνο για Φυσική, ή και για άλλα μαθήματα;</summary>
+          <p>Λειτουργεί για οποιοδήποτε μάθημα/αντικείμενο. Οι αρχές είναι ίδιες ανεξαρτήτως ύλης.</p>
         </details>
-
-        <details class="accordion-item">
-          <summary>Πόσο χρόνο παίρνει να δω αποτέλεσμα;<span class="accordion-icon">+</span></summary>
-          <p class="accordion-a">Δεν είναι "get rich quick". Χρειάζεται σταθερή δουλειά 2-3 βίντεο/βδομάδα για μερικές εβδομάδες πριν φανούν πωλήσεις — ο οδηγός σου δείχνει ακριβώς πώς να το κάνεις χωρίς να καείς.</p>
+        <details>
+          <summary>Πόσο χρόνο παίρνει να δω αποτέλεσμα;</summary>
+          <p>Δεν είναι "get rich quick". Χρειάζεται σταθερή δουλειά 2-3 βίντεο/βδομάδα για μερικές εβδομάδες πριν φανούν πωλήσεις — ο οδηγός σου δείχνει ακριβώς πώς να το κάνεις χωρίς να καείς.</p>
         </details>
-
-        <details class="accordion-item">
-          <summary>Χρειάζομαι ήδη ακολούθους/κοινό για να ξεκινήσω;<span class="accordion-icon">+</span></summary>
-          <p class="accordion-a">Όχι. Ο οδηγός καλύπτει το πώς χτίζεις κοινό από το μηδέν.</p>
+        <details>
+          <summary>Χρειάζομαι ήδη ακολούθους/κοινό για να ξεκινήσω;</summary>
+          <p>Όχι. Ο οδηγός καλύπτει το πώς χτίζεις κοινό από το μηδέν.</p>
         </details>
-
-        <details class="accordion-item">
-          <summary>Τι ακριβώς παίρνω;<span class="accordion-icon">+</span></summary>
-          <p class="accordion-a">3 ψηφιακοί οδηγοί (PDF), άμεση παράδοση μετά την πληρωμή. Όχι live coaching/κλήσεις.</p>
+        <details>
+          <summary>Τι ακριβώς παίρνω;</summary>
+          <p>3 ψηφιακοί οδηγοί (PDF), άμεση παράδοση μετά την πληρωμή. Όχι live coaching/κλήσεις.</p>
         </details>
-
-        <details class="accordion-item">
-          <summary>Ισχύει και αν διδάσκω online μόνο / offline μόνο;<span class="accordion-icon">+</span></summary>
-          <p class="accordion-a">Ισχύει και στις δύο περιπτώσεις — οι τεχνικές αφορούν το πώς βρίσκεις μαθητές, όχι το πώς διδάσκεις.</p>
+        <details>
+          <summary>Ισχύει και αν διδάσκω online μόνο / offline μόνο;</summary>
+          <p>Ισχύει και στις δύο περιπτώσεις — οι τεχνικές αφορούν το πώς βρίσκεις μαθητές, όχι το πώς διδάσκεις.</p>
         </details>
-
-        <details class="accordion-item">
-          <summary>Θα χρειαστεί να πληρώσω κι άλλα εργαλεία μετά;<span class="accordion-icon">+</span></summary>
-          <p class="accordion-a">Όλα τα εργαλεία που προτείνονται έχουν δωρεάν πλάνο επαρκές για να ξεκινήσεις.</p>
+        <details>
+          <summary>Θα χρειαστεί να πληρώσω κι άλλα εργαλεία μετά;</summary>
+          <p>Όλα τα εργαλεία που προτείνονται έχουν δωρεάν πλάνο επαρκές για να ξεκινήσεις.</p>
         </details>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ═══════════════════════════════ CLOSING CTA ══════════════════════════ -->
-  <section id="closing-cta">
-    <div class="container">
-      <p class="closing-cta-text fade-in">Ό,τι αμφιβολία είχες, μόλις απαντήθηκε.</p>
-      <a href="https://buy.stripe.com/3cIeVfalF0P7dmQb2Q7EQ05" target="_blank" rel="noopener" class="btn btn-primary btn-large fade-in">Κάν' το δικό σου τώρα 🚀</a>
-    </div>
-  </section>
+    <section class="wrap sec narrow center" id="closing-cta">
+      <p class="lead">Ό,τι αμφιβολία είχες, μόλις απαντήθηκε.</p>
+      <a href="https://buy.stripe.com/3cIeVfalF0P7dmQb2Q7EQ05" target="_blank" rel="noopener" class="btn btn-red btn-big">Κάν' το δικό σου τώρα 🚀</a>
+    </section>
+  </main>
 
-  <!-- ════════════════════════════ FOOTER ══════════════════════════════ -->
-  <footer>
-    <p>© 2026 Κωνσταντίνος Μπέλμπας</p>
+  <footer class="wrap foot">
+    <a href="/resources">Όλο το υλικό</a>
+    <a href="/resources#kathigites">Για καθηγητές</a>
+    <a href="https://instagram.com/kbelmpas" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://tiktok.com/@kbelmpas" target="_blank" rel="noopener">TikTok</a>
+    <a href="https://youtube.com/@kbelmpas" target="_blank" rel="noopener">YouTube</a>
+    <a href="https://linkedin.com/in/konstantinos-belmpas" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="/seminario/oroi">Όροι και απόρρητο</a>
+    <span>© 2026 Κωνσταντίνος Μπέλμπας</span>
   </footer>
 
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-  <script src="js/main.js"></script>
+  <script src="/js/main.js"></script>
   <script>
     document.querySelectorAll('.flip-card').forEach(function (card) {
-      card.addEventListener('click', function () {
-        card.classList.toggle('is-flipped');
+      function flip() { card.classList.toggle('is-flipped'); }
+      card.addEventListener('click', flip);
+      card.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); flip(); }
       });
     });
   </script>

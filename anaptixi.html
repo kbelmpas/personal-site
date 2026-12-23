@@ -15,131 +15,94 @@
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/site.css" />
 </head>
 <body>
 
-  <!-- ═══════════════════════════════ NAV ═══════════════════════════════ -->
-  <nav id="navbar">
-    <div class="nav-container">
-      <a href="index.html#hero" class="nav-brand">
-        <span class="nav-name">Κωνσταντίνος Μπέλμπας</span>
-        <span class="nav-subtitle">Καθηγητής Φυσικής Πανελληνίων</span>
-      </a>
-      <div class="nav-right">
-        <div class="glass-radio-group" id="glass-nav">
-          <div class="glass-glider" id="nav-glider"></div>
-          <ul class="nav-links" id="nav-links">
-            <li><a href="/#services">Υπηρεσίες</a></li>
-            <li><a href="/#resources-teaser">Υλικό</a></li>
-            <li><a href="/#testimonials">Μαρτυρίες</a></li>
-            <li><a href="/#about">Ποιος Είμαι</a></li>
-            <li><a href="/#contact">Επικοινωνία</a></li>
-          </ul>
-        </div>
-        <div class="cyber-toggle-wrapper">
-          <input type="checkbox" class="cyber-toggle-checkbox" id="cyber-toggle-input" aria-label="Toggle dark/light mode">
-          <label class="cyber-toggle" for="cyber-toggle-input">
-            <div class="cyber-toggle-track">
-              <div class="cyber-toggle-track-glow"></div>
-            </div>
-            <div class="cyber-toggle-thumb">
-              <div class="cyber-toggle-thumb-icon">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L3 14h9l-1 8 10-12h-9z"/></svg>
-              </div>
-            </div>
-          </label>
-        </div>
-        <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
-          <span></span><span></span><span></span>
-        </button>
-      </div>
+  <header class="site-head">
+    <div class="wrap top">
+      <a href="/" class="top-name">Κωνσταντίνος Μπέλμπας</a>
+      <nav class="top-nav" id="top-nav" aria-label="Κύριο μενού">
+        <a href="/#services">Ιδιαίτερα</a>
+        <a href="/seminario/">Σεμινάριο</a>
+        <a href="/odigos-epiviosis-fysikis">Οδηγός</a>
+        <a href="/#contact" class="top-contact">Επικοινωνία</a>
+      </nav>
+      <span class="nt-badge"><svg viewBox="17 19 66 80" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M50 48C50 40 53 30 58 24"/><path d="M53 34C57 26 68 28 64 36C60 42 53 34 53 34Z" stroke-width="5"/><path d="M50 48C55 38 72 38 76 52C80 64 76 80 64 88C58 93 54 94 50 94C46 94 42 93 36 88C24 80 20 64 24 52C28 38 45 38 50 48Z"/></svg><span><strong>Newtonaki</strong><small>σύντομα</small></span></span>
+      <button type="button" class="menu-btn" id="menu-btn" aria-controls="top-nav" aria-expanded="false" aria-label="Άνοιγμα μενού"><svg class="i-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg><svg class="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg></button>
     </div>
-  </nav>
+  </header>
 
-  <!-- ═══════════════════════════ PRODUCT LANDING ═══════════════════════ -->
-  <section id="product-landing">
-    <div class="container">
-      <a href="resources.html" class="back-link fade-in">← Πίσω στο Υλικό &amp; Σεμινάρια</a>
-
-      <div class="card-header-row">
-        <span class="section-label fade-in">Για Καθηγητές</span>
-        <span class="badge fade-in">Πιο Δημοφιλές</span>
+  <main>
+    <section class="wrap page-hero" id="product-landing">
+      <a href="resources.html" class="back">← Πίσω στο Υλικό &amp; Σεμινάρια</a>
+      <h1>Η Ανάπτυξη</h1>
+      <p class="hero-sub">Πώς Χτίζεις Personal Brand που Πουλάει το Ebook σου Μόνο του</p>
+      <div class="hero-actions">
+        <a href="#timi" class="btn btn-red btn-big">Χτίσε το brand σου 🚀</a>
       </div>
-      <h1 class="product-title fade-in">Η Ανάπτυξη</h1>
-      <p class="product-subtitle fade-in">Πώς Χτίζεις Personal Brand που Πουλάει το Ebook σου Μόνο του</p>
+      <p class="hero-facts">Για Καθηγητές · <strong>Πιο Δημοφιλές</strong> · 4.000.000+ views · 4.000+ followers</p>
+    </section>
 
-      <p class="ebook-grade-badge fade-in">4.000.000+ views · 4.000+ followers</p>
-
-      <p class="chapters-title fade-in">Τι Περιλαμβάνει:</p>
-
-      <div class="inclusion-banner fade-in">
-        <span class="inclusion-icon">📦</span>
-        <span>Περιλαμβάνει όλο το περιεχόμενο του "Το Ξεκίνημα"</span>
+    <section class="band">
+      <div class="wrap sec">
+        <h2>Τι Περιλαμβάνει:</h2>
+        <p class="note">📦 Περιλαμβάνει όλο το περιεχόμενο του "Το Ξεκίνημα"</p>
+        <ul class="checks">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Ποια πλατφόρμα διαλέγεις ως κύρια στρατηγική (TikTok vs Instagram) — και γιατί ανεβάζεις παντού ταυτόχρονα</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Πώς φτιάχνεις content γρήγορα με batch recording (1-2 ώρες/βδομάδα, όχι καθημερινά)</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Ιδέες περιεχομένου που δουλεύουν ειδικά για καθηγητές</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>Πώς μετατρέπεις views σε πωλήσεις (bio link, CTA σε 1 στα 5-6 βίντεο)</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span>3 έτοιμα AI prompts για positioning, κοινό και μηνιαίο πλάνο content</span></li>
+        </ul>
       </div>
+    </section>
 
-      <ul class="product-features">
-        <li class="product-feature fade-in">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-          <span>Ποια πλατφόρμα διαλέγεις ως κύρια στρατηγική (TikTok vs Instagram) — και γιατί ανεβάζεις παντού ταυτόχρονα</span>
-        </li>
-        <li class="product-feature fade-in">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-          <span>Πώς φτιάχνεις content γρήγορα με batch recording (1-2 ώρες/βδομάδα, όχι καθημερινά)</span>
-        </li>
-        <li class="product-feature fade-in">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-          <span>Ιδέες περιεχομένου που δουλεύουν ειδικά για καθηγητές</span>
-        </li>
-        <li class="product-feature fade-in">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-          <span>Πώς μετατρέπεις views σε πωλήσεις (bio link, CTA σε 1 στα 5-6 βίντεο)</span>
-        </li>
-        <li class="product-feature fade-in">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
-          <span>3 έτοιμα AI prompts για positioning, κοινό και μηνιαίο πλάνο content</span>
-        </li>
-      </ul>
-
-      <div class="info-columns fade-in">
-        <div class="info-column">
-          <span class="info-icon">✅</span>
+    <section class="wrap sec narrow">
+      <div class="grid">
+        <div class="card">
+          <span class="card-icon">✅</span>
           <p><strong>Για ποιον είναι:</strong> Έχεις ήδη (ή μόλις έφτιαξες) το ebook σου και θες σταθερή ροή νέου κοινού να το ανακαλύπτει.</p>
         </div>
-        <div class="info-column">
-          <span class="info-icon">❌</span>
+        <div class="card">
+          <span class="card-icon">❌</span>
           <p><strong>Δεν είναι για:</strong> Αν δεν έχεις ακόμα ebook — ξεκίνα από το <a href="ekinima.html">Ξεκίνημα</a>.</p>
         </div>
       </div>
 
-      <div class="mini-faq fade-in">
-        <div class="faq-item">
-          <p class="faq-q">Χρειάζομαι ήδη followers για να ξεκινήσω;</p>
-          <p class="faq-a">Όχι, ξεκινάς από το μηδέν — αυτό ακριβώς καλύπτει το πακέτο.</p>
-        </div>
-        <div class="faq-item">
-          <p class="faq-q">Πόσο χρόνο παίρνει τη βδομάδα;</p>
-          <p class="faq-a">1-2 ώρες, με τη μέθοδο batch recording που περιγράφεται μέσα.</p>
-        </div>
+      <div class="faq">
+        <details>
+          <summary>Χρειάζομαι ήδη followers για να ξεκινήσω;</summary>
+          <p>Όχι, ξεκινάς από το μηδέν — αυτό ακριβώς καλύπτει το πακέτο.</p>
+        </details>
+        <details>
+          <summary>Πόσο χρόνο παίρνει τη βδομάδα;</summary>
+          <p>1-2 ώρες, με τη μέθοδο batch recording που περιγράφεται μέσα.</p>
+        </details>
       </div>
+    </section>
 
-      <p class="upgrade-nudge fade-in">Έχεις ήδη αγοράσει "Το Ξεκίνημα"; Στείλε μήνυμα στο Instagram/TikTok @kbelmpas για εκπτωτικό κωδικό.</p>
-
-      <div class="product-price-block fade-in">
-        <span class="product-price">24€</span>
-        <a href="https://buy.stripe.com/fZu28t51leFX2Ic2wk7EQ04" target="_blank" rel="noopener" class="btn btn-primary btn-large">Χτίσε το brand σου 🚀</a>
+    <section class="wrap sec narrow" id="timi">
+      <p class="note">Έχεις ήδη αγοράσει "Το Ξεκίνημα"; Στείλε μήνυμα στο Instagram/TikTok @kbelmpas για εκπτωτικό κωδικό.</p>
+      <div class="buy">
+        <span class="price">24€</span>
+        <a href="https://buy.stripe.com/fZu28t51leFX2Ic2wk7EQ04" target="_blank" rel="noopener" class="btn btn-red btn-big">Χτίσε το brand σου 🚀</a>
       </div>
-    </div>
-  </section>
+    </section>
+  </main>
 
-  <!-- ════════════════════════════ FOOTER ══════════════════════════════ -->
-  <footer>
-    <p>© 2026 Κωνσταντίνος Μπέλμπας</p>
+  <footer class="wrap foot">
+    <a href="/resources">Όλο το υλικό</a>
+    <a href="/resources#kathigites">Για καθηγητές</a>
+    <a href="https://instagram.com/kbelmpas" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://tiktok.com/@kbelmpas" target="_blank" rel="noopener">TikTok</a>
+    <a href="https://youtube.com/@kbelmpas" target="_blank" rel="noopener">YouTube</a>
+    <a href="https://linkedin.com/in/konstantinos-belmpas" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="/seminario/oroi">Όροι και απόρρητο</a>
+    <span>© 2026 Κωνσταντίνος Μπέλμπας</span>
   </footer>
 
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-  <script src="js/main.js"></script>
+  <script src="/js/main.js"></script>
 </body>
 </html>

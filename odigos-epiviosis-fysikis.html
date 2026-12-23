@@ -15,134 +15,109 @@
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/site.css" />
 </head>
 <body>
 
-  <!-- ═══════════════════════════════ NAV ═══════════════════════════════ -->
-  <nav id="navbar">
-    <div class="nav-container">
-      <a href="index.html#hero" class="nav-brand">
-        <span class="nav-name">Κωνσταντίνος Μπέλμπας</span>
-        <span class="nav-subtitle">Καθηγητής Φυσικής Πανελληνίων</span>
-      </a>
-      <div class="nav-right">
-        <div class="glass-radio-group" id="glass-nav">
-          <div class="glass-glider" id="nav-glider"></div>
-          <ul class="nav-links" id="nav-links">
-            <li><a href="/#services">Υπηρεσίες</a></li>
-            <li><a href="/#resources-teaser">Υλικό</a></li>
-            <li><a href="/#testimonials">Μαρτυρίες</a></li>
-            <li><a href="/#about">Ποιος Είμαι</a></li>
-            <li><a href="/#contact">Επικοινωνία</a></li>
-          </ul>
-        </div>
-        <div class="cyber-toggle-wrapper">
-          <input type="checkbox" class="cyber-toggle-checkbox" id="cyber-toggle-input" aria-label="Toggle dark/light mode">
-          <label class="cyber-toggle" for="cyber-toggle-input">
-            <div class="cyber-toggle-track">
-              <div class="cyber-toggle-track-glow"></div>
-            </div>
-            <div class="cyber-toggle-thumb">
-              <div class="cyber-toggle-thumb-icon">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L3 14h9l-1 8 10-12h-9z"/></svg>
-              </div>
-            </div>
-          </label>
-        </div>
-        <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
-          <span></span><span></span><span></span>
-        </button>
-      </div>
+  <header class="site-head">
+    <div class="wrap top">
+      <a href="/" class="top-name">Κωνσταντίνος Μπέλμπας</a>
+      <nav class="top-nav" id="top-nav" aria-label="Κύριο μενού">
+        <a href="/#services">Ιδιαίτερα</a>
+        <a href="/seminario/">Σεμινάριο</a>
+        <a href="/odigos-epiviosis-fysikis">Οδηγός</a>
+        <a href="/#contact" class="top-contact">Επικοινωνία</a>
+      </nav>
+      <span class="nt-badge"><svg viewBox="17 19 66 80" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M50 48C50 40 53 30 58 24"/><path d="M53 34C57 26 68 28 64 36C60 42 53 34 53 34Z" stroke-width="5"/><path d="M50 48C55 38 72 38 76 52C80 64 76 80 64 88C58 93 54 94 50 94C46 94 42 93 36 88C24 80 20 64 24 52C28 38 45 38 50 48Z"/></svg><span><strong>Newtonaki</strong><small>σύντομα</small></span></span>
+      <button type="button" class="menu-btn" id="menu-btn" aria-controls="top-nav" aria-expanded="false" aria-label="Άνοιγμα μενού"><svg class="i-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg><svg class="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><line x1="6" y1="6" x2="18" y2="18"/><line x1="18" y1="6" x2="6" y2="18"/></svg></button>
     </div>
-  </nav>
+  </header>
 
-  <!-- ═══════════════════════════ EBOOK LANDING ═══════════════════════════ -->
-  <section id="ebook-landing">
-    <div class="container">
-      <a href="/resources" class="back-link fade-in">← Πίσω στο Υλικό &amp; Σεμινάρια</a>
+  <main>
+    <section class="wrap page-hero" id="ebook-landing">
+      <a href="/resources" class="back">← Πίσω στο Υλικό &amp; Σεμινάρια</a>
+      <h1>Οδηγός Επιβίωσης Φυσικής</h1>
+      <p class="hero-sub">«Κουράστηκες να διαβάζεις ατελείωτες ώρες και να βλέπεις το 20 ως ένα άπιαστο όνειρο;»</p>
+      <div class="hero-actions">
+        <a href="#timi" class="btn btn-red btn-big">Κάν' το δικό σου τώρα 🚀</a>
+      </div>
+      <p class="hero-facts">✅ Ιδανικό για Α', Β' και Γ' Λυκείου · <strong>100+ μαθητές</strong> τον έχουν ήδη</p>
+    </section>
 
-      <span class="section-label fade-in">Οδηγός Επιβίωσης Φυσικής</span>
-      <h1 class="fade-in">Οδηγός Επιβίωσης Φυσικής</h1>
+    <section class="band">
+      <div class="wrap sec">
+        <div class="text">
+          <p class="lead">Η Φυσική των Πανελληνίων δεν είναι διαγωνισμός ευφυΐας. Είναι ένα παιχνίδι στρατηγικής.</p>
+          <p>Μετά από χιλιάδες ώρες επίλυσης ασκήσεων και διδασκαλίας, αποστάζω όλη τη γνώση σε έναν οδηγό που σου μαθαίνει πώς να σκέφτεσαι, όχι πώς να παπαγαλίζεις.</p>
+        </div>
+      </div>
+    </section>
 
-      <p class="ebook-hook fade-in">«Κουράστηκες να διαβάζεις ατελείωτες ώρες και να βλέπεις το 20 ως ένα άπιαστο όνειρο;»</p>
-
-      <p class="ebook-sub fade-in">Η Φυσική των Πανελληνίων δεν είναι διαγωνισμός ευφυΐας. Είναι ένα παιχνίδι στρατηγικής.</p>
-      <p class="ebook-bridge fade-in">Μετά από χιλιάδες ώρες επίλυσης ασκήσεων και διδασκαλίας, αποστάζω όλη τη γνώση σε έναν οδηγό που σου μαθαίνει πώς να σκέφτεσαι, όχι πώς να παπαγαλίζεις.</p>
-
-      <p class="ebook-grade-badge fade-in">✅ Ιδανικό για Α', Β' και Γ' Λυκείου</p>
-
-      <p class="chapters-title fade-in">Τι περιλαμβάνει ο οδηγός:</p>
-
-      <div class="chapters-grid">
-
-        <div class="chapter-card fade-in">
-          <span class="chapter-num">01</span>
-          <div class="chapter-body">
-            <h4>Ο Κανόνας του Σχήματος</h4>
+    <section class="wrap sec narrow">
+      <h2>Τι περιλαμβάνει ο οδηγός:</h2>
+      <ol class="steps">
+        <li class="step">
+          <span class="step-num">01</span>
+          <div>
+            <h3>Ο Κανόνας του Σχήματος</h3>
             <p>Πώς να λύνεις το 50% της άσκησης πριν καν γράψεις τύπο. (Αν δεν μπορείς να το σχεδιάσεις, δεν μπορείς να το λύσεις).</p>
           </div>
-        </div>
-
-        <div class="chapter-card fade-in">
-          <span class="chapter-num">02</span>
-          <div class="chapter-body">
-            <h4>Ο Αποκωδικοποιητής</h4>
+        </li>
+        <li class="step">
+          <span class="step-num">02</span>
+          <div>
+            <h3>Ο Αποκωδικοποιητής</h3>
             <p>Μάθε να μεταφράζεις τις "κρυφές" λέξεις των εξεταστών (Λείος, Αβαρής, Σταθερή Ταχύτητα) σε δεδομένα.</p>
           </div>
-        </div>
-
-        <div class="chapter-card fade-in">
-          <span class="chapter-num">03–04</span>
-          <div class="chapter-body">
-            <h4>Hacking στα Θέματα Α &amp; Β</h4>
+        </li>
+        <li class="step">
+          <span class="step-num">03–04</span>
+          <div>
+            <h3>Hacking στα Θέματα Α &amp; Β</h3>
             <p>Οι dirty τεχνικές για να "κλειδώσεις" τις πρώτες 50 μονάδες χωρίς απώλειες.</p>
           </div>
-        </div>
-
-        <div class="chapter-card fade-in">
-          <span class="chapter-num">05</span>
-          <div class="chapter-body">
-            <h4>Το Endgame (Θέματα Γ &amp; Δ)</h4>
+        </li>
+        <li class="step">
+          <span class="step-num">05</span>
+          <div>
+            <h3>Το Endgame (Θέματα Γ &amp; Δ)</h3>
             <p>Η ψυχολογία και η μεθοδολογία για τα "δύσκολα" ερωτήματα που κρίνουν την είσοδο στη σχολή σου.</p>
           </div>
-        </div>
-
-        <div class="chapter-card chapter-bonus fade-in">
-          <span class="chapter-num accent">★</span>
-          <div class="chapter-body">
-            <h4>BONUS: AI Physics Mastermind</h4>
+        </li>
+        <li class="step">
+          <span class="step-num">★</span>
+          <div>
+            <h3>BONUS: AI Physics Mastermind</h3>
             <p>Τα ακριβή prompts για να χρησιμοποιήσεις την Τεχνητή Νοημοσύνη (ChatGPT/Gemini) ως προσωπικό σου καθηγητή 24/7.</p>
           </div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="wrap sec narrow" id="timi">
+      <div class="buy">
+        <div class="buy-text">
+          <h3>Σταμάτα να διαβάζεις σαν ρομπότ. Ξεκίνα να λύνεις σαν <strong>Mastermind.</strong></h3>
+          <p>Το έχουν κάνει ήδη δικό τους <strong>100+ μαθητές</strong></p>
         </div>
-
+        <span class="price"><s>24€</s>9,99€</span>
+        <a href="https://buy.stripe.com/3cI5kFgK3gO582w0oc7EQ00" target="_blank" rel="noopener" class="btn btn-red btn-big">Κάν' το δικό σου τώρα 🚀</a> <!-- TODO: όταν ανοίξει το newtonaki.gr → https://newtonaki.gr/p/odigos -->
       </div>
+    </section>
+  </main>
 
-      <div class="ebook-footer fade-in">
-        <div class="social-proof">
-          <div class="avatar-stack" aria-hidden="true">
-            <span class="avatar"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.418 3.582-8 8-8s8 3.582 8 8"/></svg></span>
-            <span class="avatar"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.418 3.582-8 8-8s8 3.582 8 8"/></svg></span>
-            <span class="avatar"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.418 3.582-8 8-8s8 3.582 8 8"/></svg></span>
-            <span class="avatar"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.418 3.582-8 8-8s8 3.582 8 8"/></svg></span>
-          </div>
-          <span>Το έχουν κάνει ήδη δικό τους <strong class="accent">100+ μαθητές</strong></span>
-        </div>
-        <p class="ebook-closing">Σταμάτα να διαβάζεις σαν ρομπότ. Ξεκίνα να λύνεις σαν <strong>Mastermind.</strong></p>
-        <div class="resource-price"><span class="price-old">24€</span><span class="price-new">9,99€</span></div>
-        <a href="https://buy.stripe.com/3cI5kFgK3gO582w0oc7EQ00" target="_blank" rel="noopener" class="btn btn-primary btn-large">Κάν' το δικό σου τώρα 🚀</a> <!-- TODO: όταν ανοίξει το newtonaki.gr → https://newtonaki.gr/p/odigos -->
-      </div>
-    </div>
-  </section>
-
-  <!-- ════════════════════════════ FOOTER ══════════════════════════════ -->
-  <footer>
-    <p>© 2026 Κωνσταντίνος Μπέλμπας</p>
+  <footer class="wrap foot">
+    <a href="/resources">Όλο το υλικό</a>
+    <a href="/resources#kathigites">Για καθηγητές</a>
+    <a href="https://instagram.com/kbelmpas" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://tiktok.com/@kbelmpas" target="_blank" rel="noopener">TikTok</a>
+    <a href="https://youtube.com/@kbelmpas" target="_blank" rel="noopener">YouTube</a>
+    <a href="https://linkedin.com/in/konstantinos-belmpas" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="/seminario/oroi">Όροι και απόρρητο</a>
+    <span>© 2026 Κωνσταντίνος Μπέλμπας</span>
   </footer>
 
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-  <script src="js/main.js"></script>
+  <script src="/js/main.js"></script>
 </body>
 </html>
